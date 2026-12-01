@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:05:06+00:00",
+ "generated_at": "2026-12-01T22:19:50+00:00",
  "schema_version": 2,
  "thresholds": {
   "min_days": 14,
@@ -13,11 +13,7 @@
   "learning": 371,
   "fake": 0
  },
- "new_today": [
-  "iphone-17-256gb-blue",
-  "haier-50-qled-tv",
-  "airfryer-xl-6-2l"
- ],
+ "new_today": [],
  "deals": [
   {
    "sku_id": "buzz-lightyear-figure-12in",
@@ -619,7 +615,7 @@
      "price": 1180.0
     }
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "sku_id": "ps5-slim-disc",
@@ -1031,7 +1027,7 @@
      "price": 2960.83
     }
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "sku_id": "bits-keys-set-219pc",
@@ -1649,7 +1645,7 @@
      "price": 3990.0
     }
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "sku_id": "noon-z2913c71aa9a381535495z",
