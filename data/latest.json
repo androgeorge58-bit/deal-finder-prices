@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:37:33+00:00",
+ "generated_at": "2026-12-16T00:05:47+00:00",
  "schema_version": 2,
  "thresholds": {
   "min_days": 14,
@@ -13,13 +13,7 @@
   "learning": 372,
   "fake": 0
  },
- "new_today": [
-  "accuchek-strips-50",
-  "samsung-s26-ultra-256gb",
-  "airfryer-xl-6-2l",
-  "haier-50-qled-tv",
-  "mini-stepper-ceramic"
- ],
+ "new_today": [],
  "deals": [
   {
    "sku_id": "bits-keys-set-219pc",
@@ -423,7 +417,7 @@
      "price": 114.0
     }
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "sku_id": "samsung-s26-ultra-256gb",
@@ -625,7 +619,7 @@
      "price": 170.0
     }
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "sku_id": "airfryer-xl-6-2l",
@@ -831,7 +825,7 @@
      "price": 1159.0
     }
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "sku_id": "hair-beader-2in1",
@@ -1239,7 +1233,7 @@
      "price": 3099.0
     }
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "sku_id": "mini-stepper-ceramic",
@@ -1445,7 +1439,7 @@
      "price": 1300.0
     }
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "sku_id": "noon-z2913c71aa9a381535495z",
