@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:18:06+00:00",
+ "generated_at": "2026-12-25T11:27:25+00:00",
  "schema_version": 2,
  "thresholds": {
   "min_days": 14,
@@ -8,225 +8,15 @@
  "total_tracked": 1879,
  "counts": {
   "lowest": 0,
-  "real": 2,
-  "dropped": 21,
+  "real": 1,
+  "dropped": 22,
   "learning": 377,
   "fake": 0
  },
  "new_today": [
-  "mens-deo-dark-wood-50ml"
+  "black-knitted-blouse"
  ],
  "deals": [
-  {
-   "sku_id": "mens-deo-dark-wood-50ml",
-   "name_en": "Men Deep Black Carbon Antiperspirant Roll-On 50ml",
-   "name_ar": "مزيل عرق رجالي ديب بلاك كاربون ٥٠ مل",
-   "category": "supermarket",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/men-deep-black-carbon-dark-wood-antiperspirant-antibacterial-roll-on-dark-wood-50ml/N15767861A/p/",
-   "affiliate_url": "",
-   "image": "https://f.nooncdn.com/p/pnsku/N15767861A/45/_/1767607876/0eb84ad8-32b1-4d4f-877d-f223c3371966.jpg?width=1200",
-   "current_price": 97.45,
-   "baseline_price": 136.12,
-   "lowest_price": 72.68,
-   "highest_price": 237.0,
-   "delta_pct": 28.4,
-   "observed_pct": 58.9,
-   "days_tracked": 79,
-   "verdict": "real",
-   "tone": "jade",
-   "headline_en": "Real deal — 28.4% below its usual price",
-   "headline_ar": "خصم حقيقي — أقل بـ 28.4% من سعره المعتاد",
-   "quiet_raise": {
-    "raised_on": "2026-11-09",
-    "price_before": 73.0,
-    "price_after": 174.0,
-    "raise_pct": 138.4,
-    "still_above_pre_raise_pct": 33.5
-   },
-   "last_seen": "2026-12-24",
-   "captured_at": "2026-12-24T11:16:15+00:00",
-   "history": [
-    {
-     "date": "2026-08-10",
-     "price": 72.68
-    },
-    {
-     "date": "2026-08-11",
-     "price": 72.68
-    },
-    {
-     "date": "2026-08-13",
-     "price": 72.68
-    },
-    {
-     "date": "2026-08-15",
-     "price": 72.68
-    },
-    {
-     "date": "2026-09-12",
-     "price": 75.0
-    },
-    {
-     "date": "2026-09-18",
-     "price": 75.0
-    },
-    {
-     "date": "2026-10-11",
-     "price": 106.0
-    },
-    {
-     "date": "2026-10-14",
-     "price": 235.0
-    },
-    {
-     "date": "2026-10-16",
-     "price": 222.0
-    },
-    {
-     "date": "2026-10-17",
-     "price": 123.0
-    },
-    {
-     "date": "2026-10-18",
-     "price": 237.0
-    },
-    {
-     "date": "2026-10-19",
-     "price": 207.0
-    },
-    {
-     "date": "2026-10-22",
-     "price": 170.0
-    },
-    {
-     "date": "2026-10-24",
-     "price": 187.0
-    },
-    {
-     "date": "2026-10-26",
-     "price": 189.0
-    },
-    {
-     "date": "2026-10-28",
-     "price": 195.0
-    },
-    {
-     "date": "2026-10-30",
-     "price": 180.0
-    },
-    {
-     "date": "2026-11-02",
-     "price": 165.0
-    },
-    {
-     "date": "2026-11-03",
-     "price": 77.0
-    },
-    {
-     "date": "2026-11-05",
-     "price": 212.0
-    },
-    {
-     "date": "2026-11-07",
-     "price": 170.0
-    },
-    {
-     "date": "2026-11-09",
-     "price": 174.0
-    },
-    {
-     "date": "2026-11-11",
-     "price": 123.0
-    },
-    {
-     "date": "2026-11-13",
-     "price": 73.0
-    },
-    {
-     "date": "2026-11-15",
-     "price": 153.0
-    },
-    {
-     "date": "2026-11-17",
-     "price": 91.0
-    },
-    {
-     "date": "2026-11-19",
-     "price": 123.0
-    },
-    {
-     "date": "2026-11-20",
-     "price": 139.0
-    },
-    {
-     "date": "2026-11-22",
-     "price": 141.0
-    },
-    {
-     "date": "2026-11-24",
-     "price": 139.0
-    },
-    {
-     "date": "2026-11-26",
-     "price": 76.0
-    },
-    {
-     "date": "2026-11-28",
-     "price": 78.0
-    },
-    {
-     "date": "2026-11-30",
-     "price": 150.0
-    },
-    {
-     "date": "2026-12-04",
-     "price": 97.45
-    },
-    {
-     "date": "2026-12-06",
-     "price": 97.45
-    },
-    {
-     "date": "2026-12-07",
-     "price": 123.0
-    },
-    {
-     "date": "2026-12-10",
-     "price": 188.0
-    },
-    {
-     "date": "2026-12-12",
-     "price": 123.0
-    },
-    {
-     "date": "2026-12-14",
-     "price": 199.0
-    },
-    {
-     "date": "2026-12-17",
-     "price": 170.0
-    },
-    {
-     "date": "2026-12-19",
-     "price": 176.0
-    },
-    {
-     "date": "2026-12-21",
-     "price": 162.0
-    },
-    {
-     "date": "2026-12-23",
-     "price": 123.0
-    },
-    {
-     "date": "2026-12-24",
-     "price": 97.45
-    }
-   ],
-   "is_new": true
-  },
   {
    "sku_id": "hair-beader-2in1",
    "name_en": "2-in-1 Double the Fun Hair Beader",
@@ -238,16 +28,16 @@
    "affiliate_url": "",
    "image": "https://f.nooncdn.com/p/pnsku/N16618713A/45/_/1764242083/24584243-a639-4030-94aa-e86ea7dab804.jpg?width=1200",
    "current_price": 269.0,
-   "baseline_price": 338.97,
+   "baseline_price": 338.08,
    "lowest_price": 68.0,
    "highest_price": 716.5,
-   "delta_pct": 20.6,
+   "delta_pct": 20.4,
    "observed_pct": 62.5,
-   "days_tracked": 78,
+   "days_tracked": 79,
    "verdict": "real",
    "tone": "jade",
-   "headline_en": "Real deal — 20.6% below its usual price",
-   "headline_ar": "خصم حقيقي — أقل بـ 20.6% من سعره المعتاد",
+   "headline_en": "Real deal — 20.4% below its usual price",
+   "headline_ar": "خصم حقيقي — أقل بـ 20.4% من سعره المعتاد",
    "quiet_raise": {
     "raised_on": "2026-11-06",
     "price_before": 68.0,
@@ -255,8 +45,8 @@
     "raise_pct": 525.0,
     "still_above_pre_raise_pct": 295.6
    },
-   "last_seen": "2026-12-24",
-   "captured_at": "2026-12-24T11:16:57+00:00",
+   "last_seen": "2026-12-25",
+   "captured_at": "2026-12-25T11:26:03+00:00",
    "history": [
     {
      "date": "2026-08-10",
@@ -303,16 +93,16 @@
      "price": 355.0
     },
     {
-     "date": "2026-10-24",
+     "date": "2026-10-25",
      "price": 323.96
     },
     {
-     "date": "2026-10-26",
-     "price": 355.0
+     "date": "2026-10-27",
+     "price": 360.0
     },
     {
-     "date": "2026-10-28",
-     "price": 360.0
+     "date": "2026-10-29",
+     "price": 350.0
     },
     {
      "date": "2026-10-30",
@@ -347,15 +137,15 @@
      "price": 315.56
     },
     {
-     "date": "2026-11-13",
-     "price": 315.56
+     "date": "2026-11-14",
+     "price": 253.05
     },
     {
-     "date": "2026-11-15",
-     "price": 400.0
+     "date": "2026-11-16",
+     "price": 610.0
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-18",
      "price": 636.0
     },
     {
@@ -363,16 +153,20 @@
      "price": 716.5
     },
     {
-     "date": "2026-11-21",
-     "price": 638.0
-    },
-    {
-     "date": "2026-11-23",
+     "date": "2026-11-20",
      "price": 269.0
     },
     {
-     "date": "2026-11-25",
-     "price": 313.0
+     "date": "2026-11-22",
+     "price": 269.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 528.8
+    },
+    {
+     "date": "2026-11-26",
+     "price": 530.5
     },
     {
      "date": "2026-11-27",
@@ -387,47 +181,47 @@
      "price": 400.0
     },
     {
-     "date": "2026-12-04",
+     "date": "2026-12-05",
+     "price": 325.0
+    },
+    {
+     "date": "2026-12-07",
      "price": 89.67
     },
     {
-     "date": "2026-12-06",
-     "price": 87.0
-    },
-    {
-     "date": "2026-12-08",
-     "price": 89.67
-    },
-    {
-     "date": "2026-12-10",
-     "price": 89.67
-    },
-    {
-     "date": "2026-12-12",
+     "date": "2026-12-09",
      "price": 269.0
     },
     {
-     "date": "2026-12-14",
+     "date": "2026-12-11",
      "price": 88.0
     },
     {
-     "date": "2026-12-17",
-     "price": 390.0
-    },
-    {
-     "date": "2026-12-19",
+     "date": "2026-12-13",
      "price": 269.0
     },
     {
-     "date": "2026-12-21",
+     "date": "2026-12-16",
+     "price": 277.0
+    },
+    {
+     "date": "2026-12-18",
+     "price": 376.0
+    },
+    {
+     "date": "2026-12-20",
      "price": 269.0
     },
     {
-     "date": "2026-12-23",
+     "date": "2026-12-22",
      "price": 269.0
     },
     {
      "date": "2026-12-24",
+     "price": 269.0
+    },
+    {
+     "date": "2026-12-25",
      "price": 269.0
     }
    ],
@@ -528,6 +322,138 @@
     }
    ],
    "is_new": false
+  },
+  {
+   "sku_id": "mg63-home-gym-73kg",
+   "name_en": "MG63 Home Gym Single Station 73kg Weights",
+   "name_ar": "جهاز جيم منزلي MG63 ٧٣ كجم أوزان",
+   "category": "sports",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/mg63-multifunctional-comprehensive-training-equipment-home-gym-single-station-73kg-weights/ZDE104DD0C7C0B27E9637Z/p/",
+   "affiliate_url": "",
+   "image": "https://f.nooncdn.com/p/pzsku/ZDE104DD0C7C0B27E9637Z/45/_/1739204181/c32b6f5e-f083-4134-9637-0f1a04697529.jpg?width=1200",
+   "current_price": 11690.0,
+   "baseline_price": 24987.78,
+   "lowest_price": 11690.0,
+   "highest_price": 25600.0,
+   "delta_pct": 53.2,
+   "observed_pct": 54.3,
+   "days_tracked": 10,
+   "verdict": "dropped",
+   "tone": "jade",
+   "headline_en": "We watched it fall 54.3% in 10 days",
+   "headline_ar": "شفناه بينزل 54.3% في 10 يوم",
+   "quiet_raise": null,
+   "last_seen": "2026-12-25",
+   "captured_at": "2026-12-25T11:26:50+00:00",
+   "history": [
+    {
+     "date": "2026-08-10",
+     "price": 25600.0
+    },
+    {
+     "date": "2026-08-11",
+     "price": 25600.0
+    },
+    {
+     "date": "2026-08-12",
+     "price": 25600.0
+    },
+    {
+     "date": "2026-08-13",
+     "price": 25600.0
+    },
+    {
+     "date": "2026-08-14",
+     "price": 25600.0
+    },
+    {
+     "date": "2026-08-15",
+     "price": 25600.0
+    },
+    {
+     "date": "2026-08-16",
+     "price": 25600.0
+    },
+    {
+     "date": "2026-09-16",
+     "price": 22845.0
+    },
+    {
+     "date": "2026-09-19",
+     "price": 22845.0
+    },
+    {
+     "date": "2026-12-25",
+     "price": 11690.0
+    }
+   ],
+   "is_new": false
+  },
+  {
+   "sku_id": "black-knitted-blouse",
+   "name_en": "Black Shirring Fitted Short Sleeve Blouse",
+   "name_ar": "بلوزة سوداء بياقة قائمة بأكمام قصيرة",
+   "category": "fashion",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/black-shirring-drape-detailed-fitted-fitted-short-sleeve-stand-collar-stretch-knitted-blouse/Z2755DAFE7A69C3E1F26AZ/p/",
+   "affiliate_url": "",
+   "image": "https://f.nooncdn.com/p/pzsku/Z2755DAFE7A69C3E1F26AZ/45/_/1780596328/73ade377-ee3e-4060-8c51-3a0d9b7fa169.jpg?width=1200",
+   "current_price": 359.0,
+   "baseline_price": 660.0,
+   "lowest_price": 359.0,
+   "highest_price": 660.0,
+   "delta_pct": 45.6,
+   "observed_pct": 45.6,
+   "days_tracked": 9,
+   "verdict": "dropped",
+   "tone": "jade",
+   "headline_en": "We watched it fall 45.6% in 9 days",
+   "headline_ar": "شفناه بينزل 45.6% في 9 يوم",
+   "quiet_raise": null,
+   "last_seen": "2026-12-25",
+   "captured_at": "2026-12-25T11:23:56+00:00",
+   "history": [
+    {
+     "date": "2026-08-09",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-10",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-11",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-12",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-13",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-14",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-15",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-16",
+     "price": 660.0
+    },
+    {
+     "date": "2026-12-25",
+     "price": 359.0
+    }
+   ],
+   "is_new": true
   },
   {
    "sku_id": "noon-n43324935a",
@@ -1085,70 +1011,6 @@
     {
      "date": "2026-08-16",
      "price": 385.0
-    }
-   ],
-   "is_new": false
-  },
-  {
-   "sku_id": "mg63-home-gym-73kg",
-   "name_en": "MG63 Home Gym Single Station 73kg Weights",
-   "name_ar": "جهاز جيم منزلي MG63 ٧٣ كجم أوزان",
-   "category": "sports",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/mg63-multifunctional-comprehensive-training-equipment-home-gym-single-station-73kg-weights/ZDE104DD0C7C0B27E9637Z/p/",
-   "affiliate_url": "",
-   "image": "https://f.nooncdn.com/p/pzsku/ZDE104DD0C7C0B27E9637Z/45/_/1739204181/c32b6f5e-f083-4134-9637-0f1a04697529.jpg?width=1200",
-   "current_price": 22845.0,
-   "baseline_price": 25255.62,
-   "lowest_price": 22845.0,
-   "highest_price": 25600.0,
-   "delta_pct": 9.5,
-   "observed_pct": 10.8,
-   "days_tracked": 9,
-   "verdict": "dropped",
-   "tone": "jade",
-   "headline_en": "We watched it fall 10.8% in 9 days",
-   "headline_ar": "شفناه بينزل 10.8% في 9 يوم",
-   "quiet_raise": null,
-   "last_seen": "2026-09-19",
-   "captured_at": "2026-09-19T08:55:45+00:00",
-   "history": [
-    {
-     "date": "2026-08-10",
-     "price": 25600.0
-    },
-    {
-     "date": "2026-08-11",
-     "price": 25600.0
-    },
-    {
-     "date": "2026-08-12",
-     "price": 25600.0
-    },
-    {
-     "date": "2026-08-13",
-     "price": 25600.0
-    },
-    {
-     "date": "2026-08-14",
-     "price": 25600.0
-    },
-    {
-     "date": "2026-08-15",
-     "price": 25600.0
-    },
-    {
-     "date": "2026-08-16",
-     "price": 25600.0
-    },
-    {
-     "date": "2026-09-16",
-     "price": 22845.0
-    },
-    {
-     "date": "2026-09-19",
-     "price": 22845.0
     }
    ],
    "is_new": false
@@ -1753,6 +1615,46 @@
     {
      "date": "2026-08-16",
      "price": 549.0
+    }
+   ],
+   "is_new": false
+  },
+  {
+   "sku_id": "khaki-linen-shirt",
+   "name_en": "Khaki Sleeveless Linen Look Shirt",
+   "name_ar": "قميص كتاني بيج بدون أكمام",
+   "category": "fashion",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/khaki-zero-sleeve-linen-look-regular-regular-pattern-woven-shirt/ZE474B7548537F4466EE8Z/p/",
+   "affiliate_url": "",
+   "image": "",
+   "current_price": 359.0,
+   "baseline_price": 391.0,
+   "lowest_price": 359.0,
+   "highest_price": 391.0,
+   "delta_pct": 8.2,
+   "observed_pct": 8.2,
+   "days_tracked": 3,
+   "verdict": "learning",
+   "tone": "neutral",
+   "headline_en": "Watching this price — verdict in 11 days",
+   "headline_ar": "بنتابع السعر — الحكم خلال 11 يوم",
+   "quiet_raise": null,
+   "last_seen": "2026-12-25",
+   "captured_at": "2026-12-25T11:23:46+00:00",
+   "history": [
+    {
+     "date": "2026-08-09",
+     "price": 391.0
+    },
+    {
+     "date": "2026-08-10",
+     "price": 391.0
+    },
+    {
+     "date": "2026-12-25",
+     "price": 359.0
     }
    ],
    "is_new": false
@@ -6509,126 +6411,6 @@
     {
      "date": "2026-08-16",
      "price": 8165.0
-    }
-   ],
-   "is_new": false
-  },
-  {
-   "sku_id": "black-knitted-blouse",
-   "name_en": "Black Shirring Fitted Short Sleeve Blouse",
-   "name_ar": "بلوزة سوداء بياقة قائمة بأكمام قصيرة",
-   "category": "fashion",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/black-shirring-drape-detailed-fitted-fitted-short-sleeve-stand-collar-stretch-knitted-blouse/Z2755DAFE7A69C3E1F26AZ/p/",
-   "affiliate_url": "",
-   "image": "https://f.nooncdn.com/p/pzsku/Z2755DAFE7A69C3E1F26AZ/45/_/1780596328/73ade377-ee3e-4060-8c51-3a0d9b7fa169.jpg?width=1200",
-   "current_price": 660.0,
-   "baseline_price": 660.0,
-   "lowest_price": 660.0,
-   "highest_price": 660.0,
-   "delta_pct": 0.0,
-   "observed_pct": 0.0,
-   "days_tracked": 8,
-   "verdict": "learning",
-   "tone": "neutral",
-   "headline_en": "Watching this price — verdict in 6 days",
-   "headline_ar": "بنتابع السعر — الحكم خلال 6 يوم",
-   "quiet_raise": null,
-   "last_seen": "2026-08-16",
-   "captured_at": "2026-08-16T19:20:24+00:00",
-   "history": [
-    {
-     "date": "2026-08-09",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-10",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-11",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-12",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-13",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-14",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-15",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-16",
-     "price": 660.0
-    }
-   ],
-   "is_new": false
-  },
-  {
-   "sku_id": "dolce-gusto-espresso-16",
-   "name_en": "Dolce Gusto Espresso Buondi 16 Caps",
-   "name_ar": "دولشي غوستو إسبريسو بيوندي ١٦ كبسولة",
-   "category": "supermarket",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/dolce-gusto-espresso-buondi-16-capsules/Z6FD6714CF8C9657369D8Z/p/",
-   "affiliate_url": "",
-   "image": "https://f.nooncdn.com/p/edc73bdfe0c65cc08d40fa1a11222f95|pzsku/Z6FD6714CF8C9657369D8Z/45/1770889853/49e42c81-4f60-473c-a02e-dcb2eb1b4bbe.jpg?width=1200",
-   "current_price": 467.0,
-   "baseline_price": 467.0,
-   "lowest_price": 467.0,
-   "highest_price": 467.0,
-   "delta_pct": 0.0,
-   "observed_pct": 0.0,
-   "days_tracked": 8,
-   "verdict": "learning",
-   "tone": "neutral",
-   "headline_en": "Watching this price — verdict in 6 days",
-   "headline_ar": "بنتابع السعر — الحكم خلال 6 يوم",
-   "quiet_raise": null,
-   "last_seen": "2026-08-16",
-   "captured_at": "2026-08-16T19:19:44+00:00",
-   "history": [
-    {
-     "date": "2026-08-09",
-     "price": 467.0
-    },
-    {
-     "date": "2026-08-10",
-     "price": 467.0
-    },
-    {
-     "date": "2026-08-11",
-     "price": 467.0
-    },
-    {
-     "date": "2026-08-12",
-     "price": 467.0
-    },
-    {
-     "date": "2026-08-13",
-     "price": 467.0
-    },
-    {
-     "date": "2026-08-14",
-     "price": 467.0
-    },
-    {
-     "date": "2026-08-15",
-     "price": 467.0
-    },
-    {
-     "date": "2026-08-16",
-     "price": 467.0
     }
    ],
    "is_new": false
@@ -13462,42 +13244,6 @@
    "is_new": false
   },
   {
-   "sku_id": "khaki-linen-shirt",
-   "name_en": "Khaki Sleeveless Linen Look Shirt",
-   "name_ar": "قميص كتاني بيج بدون أكمام",
-   "category": "fashion",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/khaki-zero-sleeve-linen-look-regular-regular-pattern-woven-shirt/ZE474B7548537F4466EE8Z/p/",
-   "affiliate_url": "",
-   "image": "",
-   "current_price": 391.0,
-   "baseline_price": 391.0,
-   "lowest_price": 391.0,
-   "highest_price": 391.0,
-   "delta_pct": 0.0,
-   "observed_pct": 0.0,
-   "days_tracked": 2,
-   "verdict": "learning",
-   "tone": "neutral",
-   "headline_en": "Watching this price — verdict in 12 days",
-   "headline_ar": "بنتابع السعر — الحكم خلال 12 يوم",
-   "quiet_raise": null,
-   "last_seen": "2026-08-10",
-   "captured_at": "2026-08-10T09:02:56+00:00",
-   "history": [
-    {
-     "date": "2026-08-09",
-     "price": 391.0
-    },
-    {
-     "date": "2026-08-10",
-     "price": 391.0
-    }
-   ],
-   "is_new": false
-  },
-  {
    "sku_id": "noon-n11202998a",
    "name_en": "Lattafa Raghba Arabic Perfume EDP 100ml",
    "name_ar": "Lattafa Raghba Arabic Perfume EDP 100ml",
@@ -17309,6 +17055,86 @@
     {
      "date": "2026-08-16",
      "price": 234.95
+    }
+   ],
+   "is_new": false
+  },
+  {
+   "sku_id": "noon-n29165537a",
+   "name_en": "Vanish Liquid Stain Remover -  Coloured & White Clothes | 450ml",
+   "name_ar": "Vanish Liquid Stain Remover -  Coloured & White Clothes | 450ml",
+   "category": "supermarket",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/vanish-liquid-stain-remover-coloured-white-clothes-450ml/N29165537A/p/?o=cfad32738500797d",
+   "affiliate_url": "",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "current_price": 52.89,
+   "baseline_price": 52.89,
+   "lowest_price": 52.89,
+   "highest_price": 52.89,
+   "delta_pct": 0.0,
+   "observed_pct": 0.0,
+   "days_tracked": 3,
+   "verdict": "learning",
+   "tone": "neutral",
+   "headline_en": "Watching this price — verdict in 11 days",
+   "headline_ar": "بنتابع السعر — الحكم خلال 11 يوم",
+   "quiet_raise": null,
+   "last_seen": "2026-08-16",
+   "captured_at": "2026-08-16T05:06:18+00:00",
+   "history": [
+    {
+     "date": "2026-08-14",
+     "price": 52.89
+    },
+    {
+     "date": "2026-08-15",
+     "price": 52.89
+    },
+    {
+     "date": "2026-08-16",
+     "price": 52.89
+    }
+   ],
+   "is_new": false
+  },
+  {
+   "sku_id": "noon-n29238182a",
+   "name_en": "ATA 32-Inch HD LED TV ATA32H0N Black",
+   "name_ar": "ATA 32-Inch HD LED TV ATA32H0N Black",
+   "category": "electronics",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/32-inch-hd-led-tv-ata32h0n-black/N29238182A/p/?o=c47957430e33b8ee",
+   "affiliate_url": "",
+   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
+   "current_price": 4477.0,
+   "baseline_price": 4477.0,
+   "lowest_price": 4477.0,
+   "highest_price": 4477.0,
+   "delta_pct": 0.0,
+   "observed_pct": 0.0,
+   "days_tracked": 3,
+   "verdict": "learning",
+   "tone": "neutral",
+   "headline_en": "Watching this price — verdict in 11 days",
+   "headline_ar": "بنتابع السعر — الحكم خلال 11 يوم",
+   "quiet_raise": null,
+   "last_seen": "2026-08-16",
+   "captured_at": "2026-08-16T05:06:18+00:00",
+   "history": [
+    {
+     "date": "2026-08-14",
+     "price": 4477.0
+    },
+    {
+     "date": "2026-08-15",
+     "price": 4477.0
+    },
+    {
+     "date": "2026-08-16",
+     "price": 4477.0
     }
    ],
    "is_new": false

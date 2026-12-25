@@ -76,6 +76,7 @@
 {"sku_id": "accuchek-strips-50", "retailer": "noon", "captured_at": "2026-12-22T11:11:21+00:00", "date": "2026-12-22", "price": 670.5, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "accuchek-strips-50", "retailer": "noon", "captured_at": "2026-12-23T11:19:30+00:00", "date": "2026-12-23", "price": 699.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "accuchek-strips-50", "retailer": "noon", "captured_at": "2026-12-24T11:17:51+00:00", "date": "2026-12-24", "price": 699.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "accuchek-strips-50", "retailer": "noon", "captured_at": "2026-12-25T11:27:08+00:00", "date": "2026-12-25", "price": 699.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "airfryer-xl-6-2l", "retailer": "noon", "captured_at": "2026-08-10T22:49:23+00:00", "date": "2026-08-10", "price": 6204.35, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "airfryer-xl-6-2l", "retailer": "noon", "captured_at": "2026-08-11T08:18:50+00:00", "date": "2026-08-11", "price": 6279.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "airfryer-xl-6-2l", "retailer": "noon", "captured_at": "2026-08-12T19:09:56+00:00", "date": "2026-08-12", "price": 6279.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -156,6 +157,7 @@
 {"sku_id": "airfryer-xl-6-2l", "retailer": "noon", "captured_at": "2026-12-22T11:09:32+00:00", "date": "2026-12-22", "price": 1699.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "airfryer-xl-6-2l", "retailer": "noon", "captured_at": "2026-12-23T11:18:02+00:00", "date": "2026-12-23", "price": 6191.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "airfryer-xl-6-2l", "retailer": "noon", "captured_at": "2026-12-24T11:16:27+00:00", "date": "2026-12-24", "price": 6180.35, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "airfryer-xl-6-2l", "retailer": "noon", "captured_at": "2026-12-25T11:25:32+00:00", "date": "2026-12-25", "price": 6180.35, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "bits-keys-set-219pc", "retailer": "noon", "captured_at": "2026-08-10T22:49:42+00:00", "date": "2026-08-10", "price": 5990.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "bits-keys-set-219pc", "retailer": "noon", "captured_at": "2026-08-11T08:21:12+00:00", "date": "2026-08-11", "price": 5990.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "bits-keys-set-219pc", "retailer": "noon", "captured_at": "2026-08-12T19:10:48+00:00", "date": "2026-08-12", "price": 5990.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -229,6 +231,7 @@
 {"sku_id": "bits-keys-set-219pc", "retailer": "noon", "captured_at": "2026-12-22T11:10:21+00:00", "date": "2026-12-22", "price": 9240.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "bits-keys-set-219pc", "retailer": "noon", "captured_at": "2026-12-23T11:18:45+00:00", "date": "2026-12-23", "price": 9240.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "bits-keys-set-219pc", "retailer": "noon", "captured_at": "2026-12-24T11:17:08+00:00", "date": "2026-12-24", "price": 9240.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "bits-keys-set-219pc", "retailer": "noon", "captured_at": "2026-12-25T11:26:17+00:00", "date": "2026-12-25", "price": 9240.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "black-knitted-blouse", "retailer": "noon", "captured_at": "2026-08-09T18:34:24+00:00", "date": "2026-08-09", "price": 660.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "black-knitted-blouse", "retailer": "noon", "captured_at": "2026-08-10T22:48:08+00:00", "date": "2026-08-10", "price": 660.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "black-knitted-blouse", "retailer": "noon", "captured_at": "2026-08-11T08:15:46+00:00", "date": "2026-08-11", "price": 660.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -237,6 +240,7 @@
 {"sku_id": "black-knitted-blouse", "retailer": "noon", "captured_at": "2026-08-14T23:02:02+00:00", "date": "2026-08-14", "price": 660.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "black-knitted-blouse", "retailer": "noon", "captured_at": "2026-08-15T05:12:56+00:00", "date": "2026-08-15", "price": 660.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "black-knitted-blouse", "retailer": "noon", "captured_at": "2026-08-16T19:20:24+00:00", "date": "2026-08-16", "price": 660.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
+{"sku_id": "black-knitted-blouse", "retailer": "noon", "captured_at": "2026-12-25T11:23:56+00:00", "date": "2026-12-25", "price": 359.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "black-tea-500g", "retailer": "noon", "captured_at": "2026-08-09T18:32:16+00:00", "date": "2026-08-09", "price": 120.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "black-tea-500g", "retailer": "noon", "captured_at": "2026-08-10T22:47:06+00:00", "date": "2026-08-10", "price": 120.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "black-tea-500g", "retailer": "noon", "captured_at": "2026-08-11T08:14:09+00:00", "date": "2026-08-11", "price": 120.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -318,6 +322,7 @@
 {"sku_id": "black-tea-500g", "retailer": "noon", "captured_at": "2026-12-22T11:05:25+00:00", "date": "2026-12-22", "price": 139.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "black-tea-500g", "retailer": "noon", "captured_at": "2026-12-23T11:14:18+00:00", "date": "2026-12-23", "price": 139.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "black-tea-500g", "retailer": "noon", "captured_at": "2026-12-24T11:13:37+00:00", "date": "2026-12-24", "price": 122.5, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "black-tea-500g", "retailer": "noon", "captured_at": "2026-12-25T11:22:10+00:00", "date": "2026-12-25", "price": 139.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "buzz-lightyear-figure-12in", "retailer": "noon", "captured_at": "2026-08-10T22:49:29+00:00", "date": "2026-08-10", "price": 450.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "buzz-lightyear-figure-12in", "retailer": "noon", "captured_at": "2026-08-11T08:19:55+00:00", "date": "2026-08-11", "price": 450.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "buzz-lightyear-figure-12in", "retailer": "noon", "captured_at": "2026-08-12T19:10:04+00:00", "date": "2026-08-12", "price": 449.43, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -397,6 +402,7 @@
 {"sku_id": "buzz-lightyear-figure-12in", "retailer": "noon", "captured_at": "2026-12-22T11:09:49+00:00", "date": "2026-12-22", "price": 772.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "buzz-lightyear-figure-12in", "retailer": "noon", "captured_at": "2026-12-23T11:18:16+00:00", "date": "2026-12-23", "price": 772.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "buzz-lightyear-figure-12in", "retailer": "noon", "captured_at": "2026-12-24T11:16:43+00:00", "date": "2026-12-24", "price": 772.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "buzz-lightyear-figure-12in", "retailer": "noon", "captured_at": "2026-12-25T11:25:46+00:00", "date": "2026-12-25", "price": 772.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "detergent-oriental-9kg", "retailer": "noon", "captured_at": "2026-08-09T18:33:10+00:00", "date": "2026-08-09", "price": 550.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "detergent-oriental-9kg", "retailer": "noon", "captured_at": "2026-08-10T22:47:37+00:00", "date": "2026-08-10", "price": 529.95, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "detergent-oriental-9kg", "retailer": "noon", "captured_at": "2026-08-11T08:14:21+00:00", "date": "2026-08-11", "price": 529.95, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -476,6 +482,7 @@
 {"sku_id": "detergent-oriental-9kg", "retailer": "noon", "captured_at": "2026-12-22T11:05:55+00:00", "date": "2026-12-22", "price": 530.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "detergent-oriental-9kg", "retailer": "noon", "captured_at": "2026-12-23T11:14:49+00:00", "date": "2026-12-23", "price": 524.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "detergent-oriental-9kg", "retailer": "noon", "captured_at": "2026-12-24T11:14:04+00:00", "date": "2026-12-24", "price": 524.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "detergent-oriental-9kg", "retailer": "noon", "captured_at": "2026-12-25T11:22:39+00:00", "date": "2026-12-25", "price": 319.22, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "dolce-gusto-espresso-16", "retailer": "noon", "captured_at": "2026-08-09T18:32:25+00:00", "date": "2026-08-09", "price": 467.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "dolce-gusto-espresso-16", "retailer": "noon", "captured_at": "2026-08-10T22:47:21+00:00", "date": "2026-08-10", "price": 467.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "dolce-gusto-espresso-16", "retailer": "noon", "captured_at": "2026-08-11T08:14:12+00:00", "date": "2026-08-11", "price": 467.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -484,6 +491,7 @@
 {"sku_id": "dolce-gusto-espresso-16", "retailer": "noon", "captured_at": "2026-08-14T22:59:53+00:00", "date": "2026-08-14", "price": 467.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "dolce-gusto-espresso-16", "retailer": "noon", "captured_at": "2026-08-15T05:11:20+00:00", "date": "2026-08-15", "price": 467.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "dolce-gusto-espresso-16", "retailer": "noon", "captured_at": "2026-08-16T19:19:44+00:00", "date": "2026-08-16", "price": 467.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
+{"sku_id": "dolce-gusto-espresso-16", "retailer": "noon", "captured_at": "2026-12-25T11:22:26+00:00", "date": "2026-12-25", "price": 749.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "executive-leather-notebook", "retailer": "noon", "captured_at": "2026-08-10T22:50:27+00:00", "date": "2026-08-10", "price": 140.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "executive-leather-notebook", "retailer": "noon", "captured_at": "2026-08-11T08:23:04+00:00", "date": "2026-08-11", "price": 140.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "executive-leather-notebook", "retailer": "noon", "captured_at": "2026-08-12T19:11:58+00:00", "date": "2026-08-12", "price": 140.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -570,6 +578,7 @@
 {"sku_id": "haier-50-qled-tv", "retailer": "noon", "captured_at": "2026-12-22T11:08:28+00:00", "date": "2026-12-22", "price": 29900.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "haier-50-qled-tv", "retailer": "noon", "captured_at": "2026-12-23T11:17:06+00:00", "date": "2026-12-23", "price": 29900.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "haier-50-qled-tv", "retailer": "noon", "captured_at": "2026-12-24T11:15:48+00:00", "date": "2026-12-24", "price": 17990.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "haier-50-qled-tv", "retailer": "noon", "captured_at": "2026-12-25T11:24:46+00:00", "date": "2026-12-25", "price": 29900.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "hair-beader-2in1", "retailer": "noon", "captured_at": "2026-08-10T22:49:38+00:00", "date": "2026-08-10", "price": 337.15, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "hair-beader-2in1", "retailer": "noon", "captured_at": "2026-08-11T08:21:03+00:00", "date": "2026-08-11", "price": 337.1, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "hair-beader-2in1", "retailer": "noon", "captured_at": "2026-08-12T19:10:28+00:00", "date": "2026-08-12", "price": 392.48, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -648,6 +657,7 @@
 {"sku_id": "hair-beader-2in1", "retailer": "noon", "captured_at": "2026-12-22T11:10:03+00:00", "date": "2026-12-22", "price": 269.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "hair-beader-2in1", "retailer": "noon", "captured_at": "2026-12-23T11:18:30+00:00", "date": "2026-12-23", "price": 269.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "hair-beader-2in1", "retailer": "noon", "captured_at": "2026-12-24T11:16:57+00:00", "date": "2026-12-24", "price": 269.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "hair-beader-2in1", "retailer": "noon", "captured_at": "2026-12-25T11:26:03+00:00", "date": "2026-12-25", "price": 269.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "illy-espresso-250g", "retailer": "noon", "captured_at": "2026-08-09T18:33:14+00:00", "date": "2026-08-09", "price": 588.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "illy-espresso-250g", "retailer": "noon", "captured_at": "2026-08-10T22:47:40+00:00", "date": "2026-08-10", "price": 588.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "illy-espresso-250g", "retailer": "noon", "captured_at": "2026-08-11T08:14:26+00:00", "date": "2026-08-11", "price": 588.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -665,6 +675,7 @@
 {"sku_id": "illy-espresso-250g", "retailer": "noon", "captured_at": "2026-12-22T11:06:17+00:00", "date": "2026-12-22", "price": 268.4, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "illy-espresso-250g", "retailer": "noon", "captured_at": "2026-12-23T11:15:10+00:00", "date": "2026-12-23", "price": 599.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "illy-espresso-250g", "retailer": "noon", "captured_at": "2026-12-24T11:14:17+00:00", "date": "2026-12-24", "price": 599.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "illy-espresso-250g", "retailer": "noon", "captured_at": "2026-12-25T11:22:54+00:00", "date": "2026-12-25", "price": 599.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "iphone-17-256gb-blue", "retailer": "noon", "captured_at": "2026-08-09T18:35:15+00:00", "date": "2026-08-09", "price": 65999.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "iphone-17-256gb-blue", "retailer": "noon", "captured_at": "2026-08-10T22:48:28+00:00", "date": "2026-08-10", "price": 65999.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "iphone-17-256gb-blue", "retailer": "noon", "captured_at": "2026-08-11T08:15:56+00:00", "date": "2026-08-11", "price": 65999.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -745,6 +756,7 @@
 {"sku_id": "iphone-17-256gb-blue", "retailer": "noon", "captured_at": "2026-12-22T11:08:09+00:00", "date": "2026-12-22", "price": 18599.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "iphone-17-256gb-blue", "retailer": "noon", "captured_at": "2026-12-23T11:16:48+00:00", "date": "2026-12-23", "price": 73288.35, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "iphone-17-256gb-blue", "retailer": "noon", "captured_at": "2026-12-24T11:15:36+00:00", "date": "2026-12-24", "price": 73288.35, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "iphone-17-256gb-blue", "retailer": "noon", "captured_at": "2026-12-25T11:24:26+00:00", "date": "2026-12-25", "price": 73288.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "jumia-03694c9b1088", "retailer": "jumia", "captured_at": "2026-08-16T05:06:18+00:00", "date": "2026-08-16", "price": 135.0, "currency": "EGP", "method": "cards", "status": "ok", "note": null}
 {"sku_id": "jumia-060145ed4c08", "retailer": "jumia", "captured_at": "2026-08-14T08:42:35+00:00", "date": "2026-08-14", "price": 750.0, "currency": "EGP", "method": "cards", "status": "ok", "note": null}
 {"sku_id": "jumia-060145ed4c08", "retailer": "jumia", "captured_at": "2026-08-16T05:06:18+00:00", "date": "2026-08-16", "price": 750.0, "currency": "EGP", "method": "cards", "status": "ok", "note": null}
@@ -1478,6 +1490,7 @@
 {"sku_id": "jumia-ff1408b8df57", "retailer": "jumia", "captured_at": "2026-08-15T05:01:25+00:00", "date": "2026-08-15", "price": 50.0, "currency": "EGP", "method": "cards", "status": "ok", "note": null}
 {"sku_id": "khaki-linen-shirt", "retailer": "noon", "captured_at": "2026-08-09T18:34:13+00:00", "date": "2026-08-09", "price": 391.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "khaki-linen-shirt", "retailer": "noon", "captured_at": "2026-08-10T09:02:56+00:00", "date": "2026-08-10", "price": 391.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
+{"sku_id": "khaki-linen-shirt", "retailer": "noon", "captured_at": "2026-12-25T11:23:46+00:00", "date": "2026-12-25", "price": 359.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "mens-deo-dark-wood-50ml", "retailer": "noon", "captured_at": "2026-08-10T22:49:18+00:00", "date": "2026-08-10", "price": 72.68, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "mens-deo-dark-wood-50ml", "retailer": "noon", "captured_at": "2026-08-11T08:17:14+00:00", "date": "2026-08-11", "price": 72.68, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "mens-deo-dark-wood-50ml", "retailer": "noon", "captured_at": "2026-08-12T19:09:35+00:00", "date": "2026-08-12", "price": 72.68, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -1557,6 +1570,7 @@
 {"sku_id": "mens-deo-dark-wood-50ml", "retailer": "noon", "captured_at": "2026-12-22T11:09:10+00:00", "date": "2026-12-22", "price": 123.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "mens-deo-dark-wood-50ml", "retailer": "noon", "captured_at": "2026-12-23T11:17:35+00:00", "date": "2026-12-23", "price": 123.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "mens-deo-dark-wood-50ml", "retailer": "noon", "captured_at": "2026-12-24T11:16:15+00:00", "date": "2026-12-24", "price": 97.45, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "mens-deo-dark-wood-50ml", "retailer": "noon", "captured_at": "2026-12-25T11:25:15+00:00", "date": "2026-12-25", "price": 123.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "mg63-home-gym-73kg", "retailer": "noon", "captured_at": "2026-08-10T22:50:01+00:00", "date": "2026-08-10", "price": 25600.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "mg63-home-gym-73kg", "retailer": "noon", "captured_at": "2026-08-11T08:22:43+00:00", "date": "2026-08-11", "price": 25600.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "mg63-home-gym-73kg", "retailer": "noon", "captured_at": "2026-08-12T19:11:30+00:00", "date": "2026-08-12", "price": 25600.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -1566,6 +1580,7 @@
 {"sku_id": "mg63-home-gym-73kg", "retailer": "noon", "captured_at": "2026-08-16T05:18:47+00:00", "date": "2026-08-16", "price": 25600.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "mg63-home-gym-73kg", "retailer": "noon", "captured_at": "2026-09-16T09:23:59+00:00", "date": "2026-09-16", "price": 22845.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "mg63-home-gym-73kg", "retailer": "noon", "captured_at": "2026-09-19T08:55:45+00:00", "date": "2026-09-19", "price": 22845.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
+{"sku_id": "mg63-home-gym-73kg", "retailer": "noon", "captured_at": "2026-12-25T11:26:50+00:00", "date": "2026-12-25", "price": 11690.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "mini-stepper-ceramic", "retailer": "noon", "captured_at": "2026-08-10T22:49:51+00:00", "date": "2026-08-10", "price": 1999.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "mini-stepper-ceramic", "retailer": "noon", "captured_at": "2026-08-11T08:21:40+00:00", "date": "2026-08-11", "price": 1999.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "mini-stepper-ceramic", "retailer": "noon", "captured_at": "2026-08-12T19:11:02+00:00", "date": "2026-08-12", "price": 1999.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -1640,6 +1655,7 @@
 {"sku_id": "mini-stepper-ceramic", "retailer": "noon", "captured_at": "2026-12-22T11:10:51+00:00", "date": "2026-12-22", "price": 804.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "mini-stepper-ceramic", "retailer": "noon", "captured_at": "2026-12-23T11:19:00+00:00", "date": "2026-12-23", "price": 1772.28, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "mini-stepper-ceramic", "retailer": "noon", "captured_at": "2026-12-24T11:17:23+00:00", "date": "2026-12-24", "price": 1790.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "mini-stepper-ceramic", "retailer": "noon", "captured_at": "2026-12-25T11:26:34+00:00", "date": "2026-12-25", "price": 1700.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "noon-n11031427a", "retailer": "noon", "captured_at": "2026-08-12T18:51:44+00:00", "date": "2026-08-12", "price": 205.6, "currency": "EGP", "method": "cards", "status": "ok", "note": null}
 {"sku_id": "noon-n11031427a", "retailer": "noon", "captured_at": "2026-08-13T08:53:16+00:00", "date": "2026-08-13", "price": 205.6, "currency": "EGP", "method": "cards", "status": "ok", "note": null}
 {"sku_id": "noon-n11031427a", "retailer": "noon", "captured_at": "2026-08-14T22:52:08+00:00", "date": "2026-08-14", "price": 205.6, "currency": "EGP", "method": "cards", "status": "ok", "note": null}
@@ -6236,6 +6252,7 @@
 {"sku_id": "ps5-slim-disc", "retailer": "noon", "captured_at": "2026-12-22T11:08:50+00:00", "date": "2026-12-22", "price": 2023.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "ps5-slim-disc", "retailer": "noon", "captured_at": "2026-12-23T11:17:22+00:00", "date": "2026-12-23", "price": 57631.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "ps5-slim-disc", "retailer": "noon", "captured_at": "2026-12-24T11:16:00+00:00", "date": "2026-12-24", "price": 57730.95, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "ps5-slim-disc", "retailer": "noon", "captured_at": "2026-12-25T11:25:00+00:00", "date": "2026-12-25", "price": 57730.95, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "samsung-s26-ultra-256gb", "retailer": "noon", "captured_at": "2026-08-09T18:34:37+00:00", "date": "2026-08-09", "price": 69744.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "samsung-s26-ultra-256gb", "retailer": "noon", "captured_at": "2026-08-10T22:48:12+00:00", "date": "2026-08-10", "price": 69744.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "samsung-s26-ultra-256gb", "retailer": "noon", "captured_at": "2026-08-11T08:15:50+00:00", "date": "2026-08-11", "price": 69744.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -6314,6 +6331,7 @@
 {"sku_id": "samsung-s26-ultra-256gb", "retailer": "noon", "captured_at": "2026-12-22T11:07:45+00:00", "date": "2026-12-22", "price": 78499.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "samsung-s26-ultra-256gb", "retailer": "noon", "captured_at": "2026-12-23T11:16:35+00:00", "date": "2026-12-23", "price": 78499.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "samsung-s26-ultra-256gb", "retailer": "noon", "captured_at": "2026-12-24T11:15:22+00:00", "date": "2026-12-24", "price": 78499.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "samsung-s26-ultra-256gb", "retailer": "noon", "captured_at": "2026-12-25T11:24:11+00:00", "date": "2026-12-25", "price": 71300.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "tomato-paste-2800g", "retailer": "noon", "captured_at": "2026-08-09T18:33:19+00:00", "date": "2026-08-09", "price": 254.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "tomato-paste-2800g", "retailer": "noon", "captured_at": "2026-08-10T22:47:45+00:00", "date": "2026-08-10", "price": 254.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "tomato-paste-2800g", "retailer": "noon", "captured_at": "2026-08-11T08:14:33+00:00", "date": "2026-08-11", "price": 254.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -6393,6 +6411,7 @@
 {"sku_id": "tomato-paste-2800g", "retailer": "noon", "captured_at": "2026-12-22T11:06:38+00:00", "date": "2026-12-22", "price": 190.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "tomato-paste-2800g", "retailer": "noon", "captured_at": "2026-12-23T11:15:29+00:00", "date": "2026-12-23", "price": 254.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "tomato-paste-2800g", "retailer": "noon", "captured_at": "2026-12-24T11:14:30+00:00", "date": "2026-12-24", "price": 204.1, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "tomato-paste-2800g", "retailer": "noon", "captured_at": "2026-12-25T11:23:09+00:00", "date": "2026-12-25", "price": 254.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "women-blouse-longsleeve", "retailer": "noon", "captured_at": "2026-08-09T18:33:48+00:00", "date": "2026-08-09", "price": 289.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "women-blouse-longsleeve", "retailer": "noon", "captured_at": "2026-08-10T22:47:54+00:00", "date": "2026-08-10", "price": 289.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
 {"sku_id": "women-blouse-longsleeve", "retailer": "noon", "captured_at": "2026-08-11T08:15:09+00:00", "date": "2026-08-11", "price": 289.0, "currency": "EGP", "method": "jsonld", "status": "ok", "note": null}
@@ -6474,3 +6493,4 @@
 {"sku_id": "women-blouse-longsleeve", "retailer": "noon", "captured_at": "2026-12-22T11:06:52+00:00", "date": "2026-12-22", "price": 480.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "women-blouse-longsleeve", "retailer": "noon", "captured_at": "2026-12-23T11:15:46+00:00", "date": "2026-12-23", "price": 480.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
 {"sku_id": "women-blouse-longsleeve", "retailer": "noon", "captured_at": "2026-12-24T11:14:43+00:00", "date": "2026-12-24", "price": 341.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
+{"sku_id": "women-blouse-longsleeve", "retailer": "noon", "captured_at": "2026-12-25T11:23:32+00:00", "date": "2026-12-25", "price": 400.0, "currency": "EGP", "method": "visible_text", "status": "ok", "note": null}
