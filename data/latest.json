@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:27:25+00:00",
+ "generated_at": "2026-12-26T10:55:13+00:00",
  "schema_version": 2,
  "thresholds": {
   "min_days": 14,
@@ -8,15 +8,225 @@
  "total_tracked": 1879,
  "counts": {
   "lowest": 0,
-  "real": 1,
+  "real": 2,
   "dropped": 22,
-  "learning": 377,
+  "learning": 376,
   "fake": 0
  },
  "new_today": [
-  "black-knitted-blouse"
+  "ps5-slim-disc"
  ],
  "deals": [
+  {
+   "sku_id": "ps5-slim-disc",
+   "name_en": "PlayStation 5 Slim Disc Version",
+   "name_ar": "بلايستيشن ٥ سليم ديسك",
+   "category": "electronics",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/",
+   "affiliate_url": "",
+   "image": "https://f.nooncdn.com/p/pzsku/ZC16790565664993C16C6Z/45/_/1780467076/64f3c076-a87b-451e-8e59-6ac258f179cf.jpg?width=1200",
+   "current_price": 8330.0,
+   "baseline_price": 26455.79,
+   "lowest_price": 905.0,
+   "highest_price": 57730.95,
+   "delta_pct": 68.5,
+   "observed_pct": 85.6,
+   "days_tracked": 81,
+   "verdict": "real",
+   "tone": "jade",
+   "headline_en": "Real deal — 68.5% below its usual price",
+   "headline_ar": "خصم حقيقي — أقل بـ 68.5% من سعره المعتاد",
+   "quiet_raise": {
+    "raised_on": "2026-11-08",
+    "price_before": 1200.0,
+    "price_after": 40590.0,
+    "raise_pct": 3282.5,
+    "still_above_pre_raise_pct": 594.2
+   },
+   "last_seen": "2026-12-26",
+   "captured_at": "2026-12-26T10:53:06+00:00",
+   "history": [
+    {
+     "date": "2026-08-09",
+     "price": 35799.0
+    },
+    {
+     "date": "2026-08-10",
+     "price": 40265.7
+    },
+    {
+     "date": "2026-08-12",
+     "price": 39674.35
+    },
+    {
+     "date": "2026-08-14",
+     "price": 40265.7
+    },
+    {
+     "date": "2026-08-16",
+     "price": 39331.4
+    },
+    {
+     "date": "2026-09-16",
+     "price": 39029.25
+    },
+    {
+     "date": "2026-10-11",
+     "price": 40949.0
+    },
+    {
+     "date": "2026-10-14",
+     "price": 41084.8
+    },
+    {
+     "date": "2026-10-15",
+     "price": 905.0
+    },
+    {
+     "date": "2026-10-16",
+     "price": 1888.0
+    },
+    {
+     "date": "2026-10-18",
+     "price": 49000.0
+    },
+    {
+     "date": "2026-10-20",
+     "price": 40949.0
+    },
+    {
+     "date": "2026-10-23",
+     "price": 1199.0
+    },
+    {
+     "date": "2026-10-25",
+     "price": 42319.05
+    },
+    {
+     "date": "2026-10-27",
+     "price": 42707.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 3250.0
+    },
+    {
+     "date": "2026-11-01",
+     "price": 43333.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 43000.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 3076.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 1200.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 1450.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 1450.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 2650.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 2650.0
+    },
+    {
+     "date": "2026-11-17",
+     "price": 49000.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 7833.33
+    },
+    {
+     "date": "2026-11-21",
+     "price": 44500.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 46800.0
+    },
+    {
+     "date": "2026-11-25",
+     "price": 2205.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 2025.0
+    },
+    {
+     "date": "2026-11-30",
+     "price": 1799.0
+    },
+    {
+     "date": "2026-12-04",
+     "price": 3400.0
+    },
+    {
+     "date": "2026-12-06",
+     "price": 53000.0
+    },
+    {
+     "date": "2026-12-08",
+     "price": 2199.0
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4656.0
+    },
+    {
+     "date": "2026-12-12",
+     "price": 53678.0
+    },
+    {
+     "date": "2026-12-14",
+     "price": 53638.95
+    },
+    {
+     "date": "2026-12-17",
+     "price": 2500.0
+    },
+    {
+     "date": "2026-12-19",
+     "price": 3500.0
+    },
+    {
+     "date": "2026-12-21",
+     "price": 3199.0
+    },
+    {
+     "date": "2026-12-23",
+     "price": 57631.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 57730.95
+    },
+    {
+     "date": "2026-12-25",
+     "price": 57730.95
+    },
+    {
+     "date": "2026-12-26",
+     "price": 8330.0
+    }
+   ],
+   "is_new": true
+  },
   {
    "sku_id": "hair-beader-2in1",
    "name_en": "2-in-1 Double the Fun Hair Beader",
@@ -28,16 +238,16 @@
    "affiliate_url": "",
    "image": "https://f.nooncdn.com/p/pnsku/N16618713A/45/_/1764242083/24584243-a639-4030-94aa-e86ea7dab804.jpg?width=1200",
    "current_price": 269.0,
-   "baseline_price": 338.08,
+   "baseline_price": 337.2,
    "lowest_price": 68.0,
    "highest_price": 716.5,
-   "delta_pct": 20.4,
+   "delta_pct": 20.2,
    "observed_pct": 62.5,
-   "days_tracked": 79,
+   "days_tracked": 80,
    "verdict": "real",
    "tone": "jade",
-   "headline_en": "Real deal — 20.4% below its usual price",
-   "headline_ar": "خصم حقيقي — أقل بـ 20.4% من سعره المعتاد",
+   "headline_en": "Real deal — 20.2% below its usual price",
+   "headline_ar": "خصم حقيقي — أقل بـ 20.2% من سعره المعتاد",
    "quiet_raise": {
     "raised_on": "2026-11-06",
     "price_before": 68.0,
@@ -45,8 +255,8 @@
     "raise_pct": 525.0,
     "still_above_pre_raise_pct": 295.6
    },
-   "last_seen": "2026-12-25",
-   "captured_at": "2026-12-25T11:26:03+00:00",
+   "last_seen": "2026-12-26",
+   "captured_at": "2026-12-26T10:54:07+00:00",
    "history": [
     {
      "date": "2026-08-10",
@@ -105,35 +315,31 @@
      "price": 350.0
     },
     {
-     "date": "2026-10-30",
-     "price": 318.95
+     "date": "2026-11-01",
+     "price": 251.7
     },
     {
-     "date": "2026-11-02",
-     "price": 291.65
-    },
-    {
-     "date": "2026-11-04",
-     "price": 716.0
+     "date": "2026-11-03",
+     "price": 650.0
     },
     {
      "date": "2026-11-05",
      "price": 68.0
     },
     {
-     "date": "2026-11-06",
-     "price": 425.0
+     "date": "2026-11-07",
+     "price": 327.0
     },
     {
-     "date": "2026-11-08",
-     "price": 350.0
+     "date": "2026-11-09",
+     "price": 525.0
     },
     {
-     "date": "2026-11-10",
-     "price": 339.0
+     "date": "2026-11-11",
+     "price": 480.0
     },
     {
-     "date": "2026-11-12",
+     "date": "2026-11-13",
      "price": 315.56
     },
     {
@@ -169,59 +375,59 @@
      "price": 530.5
     },
     {
-     "date": "2026-11-27",
-     "price": 274.0
-    },
-    {
-     "date": "2026-11-29",
+     "date": "2026-11-28",
      "price": 269.0
     },
     {
-     "date": "2026-12-03",
-     "price": 400.0
+     "date": "2026-11-30",
+     "price": 269.0
     },
     {
-     "date": "2026-12-05",
-     "price": 325.0
-    },
-    {
-     "date": "2026-12-07",
+     "date": "2026-12-04",
      "price": 89.67
     },
     {
-     "date": "2026-12-09",
+     "date": "2026-12-06",
+     "price": 87.0
+    },
+    {
+     "date": "2026-12-08",
+     "price": 89.67
+    },
+    {
+     "date": "2026-12-10",
+     "price": 89.67
+    },
+    {
+     "date": "2026-12-12",
      "price": 269.0
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-14",
      "price": 88.0
     },
     {
-     "date": "2026-12-13",
+     "date": "2026-12-17",
+     "price": 390.0
+    },
+    {
+     "date": "2026-12-19",
      "price": 269.0
     },
     {
-     "date": "2026-12-16",
-     "price": 277.0
-    },
-    {
-     "date": "2026-12-18",
-     "price": 376.0
-    },
-    {
-     "date": "2026-12-20",
+     "date": "2026-12-21",
      "price": 269.0
     },
     {
-     "date": "2026-12-22",
-     "price": 269.0
-    },
-    {
-     "date": "2026-12-24",
+     "date": "2026-12-23",
      "price": 269.0
     },
     {
      "date": "2026-12-25",
+     "price": 269.0
+    },
+    {
+     "date": "2026-12-26",
      "price": 269.0
     }
    ],
@@ -334,19 +540,19 @@
    "affiliate_url": "",
    "image": "https://f.nooncdn.com/p/pzsku/ZDE104DD0C7C0B27E9637Z/45/_/1739204181/c32b6f5e-f083-4134-9637-0f1a04697529.jpg?width=1200",
    "current_price": 11690.0,
-   "baseline_price": 24987.78,
+   "baseline_price": 23658.0,
    "lowest_price": 11690.0,
    "highest_price": 25600.0,
-   "delta_pct": 53.2,
+   "delta_pct": 50.6,
    "observed_pct": 54.3,
-   "days_tracked": 10,
+   "days_tracked": 11,
    "verdict": "dropped",
    "tone": "jade",
-   "headline_en": "We watched it fall 54.3% in 10 days",
-   "headline_ar": "شفناه بينزل 54.3% في 10 يوم",
+   "headline_en": "We watched it fall 54.3% in 11 days",
+   "headline_ar": "شفناه بينزل 54.3% في 11 يوم",
    "quiet_raise": null,
-   "last_seen": "2026-12-25",
-   "captured_at": "2026-12-25T11:26:50+00:00",
+   "last_seen": "2026-12-26",
+   "captured_at": "2026-12-26T10:54:46+00:00",
    "history": [
     {
      "date": "2026-08-10",
@@ -387,73 +593,13 @@
     {
      "date": "2026-12-25",
      "price": 11690.0
+    },
+    {
+     "date": "2026-12-26",
+     "price": 11690.0
     }
    ],
    "is_new": false
-  },
-  {
-   "sku_id": "black-knitted-blouse",
-   "name_en": "Black Shirring Fitted Short Sleeve Blouse",
-   "name_ar": "بلوزة سوداء بياقة قائمة بأكمام قصيرة",
-   "category": "fashion",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/black-shirring-drape-detailed-fitted-fitted-short-sleeve-stand-collar-stretch-knitted-blouse/Z2755DAFE7A69C3E1F26AZ/p/",
-   "affiliate_url": "",
-   "image": "https://f.nooncdn.com/p/pzsku/Z2755DAFE7A69C3E1F26AZ/45/_/1780596328/73ade377-ee3e-4060-8c51-3a0d9b7fa169.jpg?width=1200",
-   "current_price": 359.0,
-   "baseline_price": 660.0,
-   "lowest_price": 359.0,
-   "highest_price": 660.0,
-   "delta_pct": 45.6,
-   "observed_pct": 45.6,
-   "days_tracked": 9,
-   "verdict": "dropped",
-   "tone": "jade",
-   "headline_en": "We watched it fall 45.6% in 9 days",
-   "headline_ar": "شفناه بينزل 45.6% في 9 يوم",
-   "quiet_raise": null,
-   "last_seen": "2026-12-25",
-   "captured_at": "2026-12-25T11:23:56+00:00",
-   "history": [
-    {
-     "date": "2026-08-09",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-10",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-11",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-12",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-13",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-14",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-15",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-16",
-     "price": 660.0
-    },
-    {
-     "date": "2026-12-25",
-     "price": 359.0
-    }
-   ],
-   "is_new": true
   },
   {
    "sku_id": "noon-n43324935a",
@@ -499,6 +645,74 @@
     {
      "date": "2026-08-16",
      "price": 70.05
+    }
+   ],
+   "is_new": false
+  },
+  {
+   "sku_id": "black-knitted-blouse",
+   "name_en": "Black Shirring Fitted Short Sleeve Blouse",
+   "name_ar": "بلوزة سوداء بياقة قائمة بأكمام قصيرة",
+   "category": "fashion",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/black-shirring-drape-detailed-fitted-fitted-short-sleeve-stand-collar-stretch-knitted-blouse/Z2755DAFE7A69C3E1F26AZ/p/",
+   "affiliate_url": "",
+   "image": "https://f.nooncdn.com/p/pzsku/Z2755DAFE7A69C3E1F26AZ/45/_/1780596328/73ade377-ee3e-4060-8c51-3a0d9b7fa169.jpg?width=1200",
+   "current_price": 359.0,
+   "baseline_price": 626.56,
+   "lowest_price": 359.0,
+   "highest_price": 660.0,
+   "delta_pct": 42.7,
+   "observed_pct": 45.6,
+   "days_tracked": 10,
+   "verdict": "dropped",
+   "tone": "jade",
+   "headline_en": "We watched it fall 45.6% in 10 days",
+   "headline_ar": "شفناه بينزل 45.6% في 10 يوم",
+   "quiet_raise": null,
+   "last_seen": "2026-12-26",
+   "captured_at": "2026-12-26T10:52:12+00:00",
+   "history": [
+    {
+     "date": "2026-08-09",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-10",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-11",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-12",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-13",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-14",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-15",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-16",
+     "price": 660.0
+    },
+    {
+     "date": "2026-12-25",
+     "price": 359.0
+    },
+    {
+     "date": "2026-12-26",
+     "price": 359.0
     }
    ],
    "is_new": false
@@ -1620,46 +1834,6 @@
    "is_new": false
   },
   {
-   "sku_id": "khaki-linen-shirt",
-   "name_en": "Khaki Sleeveless Linen Look Shirt",
-   "name_ar": "قميص كتاني بيج بدون أكمام",
-   "category": "fashion",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/khaki-zero-sleeve-linen-look-regular-regular-pattern-woven-shirt/ZE474B7548537F4466EE8Z/p/",
-   "affiliate_url": "",
-   "image": "",
-   "current_price": 359.0,
-   "baseline_price": 391.0,
-   "lowest_price": 359.0,
-   "highest_price": 391.0,
-   "delta_pct": 8.2,
-   "observed_pct": 8.2,
-   "days_tracked": 3,
-   "verdict": "learning",
-   "tone": "neutral",
-   "headline_en": "Watching this price — verdict in 11 days",
-   "headline_ar": "بنتابع السعر — الحكم خلال 11 يوم",
-   "quiet_raise": null,
-   "last_seen": "2026-12-25",
-   "captured_at": "2026-12-25T11:23:46+00:00",
-   "history": [
-    {
-     "date": "2026-08-09",
-     "price": 391.0
-    },
-    {
-     "date": "2026-08-10",
-     "price": 391.0
-    },
-    {
-     "date": "2026-12-25",
-     "price": 359.0
-    }
-   ],
-   "is_new": false
-  },
-  {
    "sku_id": "jumia-24696884",
    "name_en": "Toilex Toilet Cleaner - 500ml - 3pieces",
    "name_ar": "Toilex Toilet Cleaner - 500ml - 3pieces",
@@ -1931,6 +2105,50 @@
     {
      "date": "2026-08-16",
      "price": 18490.0
+    }
+   ],
+   "is_new": false
+  },
+  {
+   "sku_id": "khaki-linen-shirt",
+   "name_en": "Khaki Sleeveless Linen Look Shirt",
+   "name_ar": "قميص كتاني بيج بدون أكمام",
+   "category": "fashion",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/khaki-zero-sleeve-linen-look-regular-regular-pattern-woven-shirt/ZE474B7548537F4466EE8Z/p/",
+   "affiliate_url": "",
+   "image": "",
+   "current_price": 359.0,
+   "baseline_price": 380.33,
+   "lowest_price": 359.0,
+   "highest_price": 391.0,
+   "delta_pct": 5.6,
+   "observed_pct": 8.2,
+   "days_tracked": 4,
+   "verdict": "learning",
+   "tone": "neutral",
+   "headline_en": "Watching this price — verdict in 10 days",
+   "headline_ar": "بنتابع السعر — الحكم خلال 10 يوم",
+   "quiet_raise": null,
+   "last_seen": "2026-12-26",
+   "captured_at": "2026-12-26T10:51:59+00:00",
+   "history": [
+    {
+     "date": "2026-08-09",
+     "price": 391.0
+    },
+    {
+     "date": "2026-08-10",
+     "price": 391.0
+    },
+    {
+     "date": "2026-12-25",
+     "price": 359.0
+    },
+    {
+     "date": "2026-12-26",
+     "price": 359.0
     }
    ],
    "is_new": false
@@ -17095,46 +17313,6 @@
     {
      "date": "2026-08-16",
      "price": 52.89
-    }
-   ],
-   "is_new": false
-  },
-  {
-   "sku_id": "noon-n29238182a",
-   "name_en": "ATA 32-Inch HD LED TV ATA32H0N Black",
-   "name_ar": "ATA 32-Inch HD LED TV ATA32H0N Black",
-   "category": "electronics",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/32-inch-hd-led-tv-ata32h0n-black/N29238182A/p/?o=c47957430e33b8ee",
-   "affiliate_url": "",
-   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
-   "current_price": 4477.0,
-   "baseline_price": 4477.0,
-   "lowest_price": 4477.0,
-   "highest_price": 4477.0,
-   "delta_pct": 0.0,
-   "observed_pct": 0.0,
-   "days_tracked": 3,
-   "verdict": "learning",
-   "tone": "neutral",
-   "headline_en": "Watching this price — verdict in 11 days",
-   "headline_ar": "بنتابع السعر — الحكم خلال 11 يوم",
-   "quiet_raise": null,
-   "last_seen": "2026-08-16",
-   "captured_at": "2026-08-16T05:06:18+00:00",
-   "history": [
-    {
-     "date": "2026-08-14",
-     "price": 4477.0
-    },
-    {
-     "date": "2026-08-15",
-     "price": 4477.0
-    },
-    {
-     "date": "2026-08-16",
-     "price": 4477.0
     }
    ],
    "is_new": false
