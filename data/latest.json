@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:55:13+00:00",
+ "generated_at": "2026-12-27T11:05:18+00:00",
  "schema_version": 2,
  "thresholds": {
   "min_days": 14,
@@ -9,13 +9,11 @@
  "counts": {
   "lowest": 0,
   "real": 2,
-  "dropped": 22,
-  "learning": 376,
+  "dropped": 21,
+  "learning": 377,
   "fake": 0
  },
- "new_today": [
-  "ps5-slim-disc"
- ],
+ "new_today": [],
  "deals": [
   {
    "sku_id": "ps5-slim-disc",
@@ -28,16 +26,16 @@
    "affiliate_url": "",
    "image": "https://f.nooncdn.com/p/pzsku/ZC16790565664993C16C6Z/45/_/1780467076/64f3c076-a87b-451e-8e59-6ac258f179cf.jpg?width=1200",
    "current_price": 8330.0,
-   "baseline_price": 26455.79,
+   "baseline_price": 26232.02,
    "lowest_price": 905.0,
    "highest_price": 57730.95,
-   "delta_pct": 68.5,
+   "delta_pct": 68.2,
    "observed_pct": 85.6,
-   "days_tracked": 81,
+   "days_tracked": 82,
    "verdict": "real",
    "tone": "jade",
-   "headline_en": "Real deal — 68.5% below its usual price",
-   "headline_ar": "خصم حقيقي — أقل بـ 68.5% من سعره المعتاد",
+   "headline_en": "Real deal — 68.2% below its usual price",
+   "headline_ar": "خصم حقيقي — أقل بـ 68.2% من سعره المعتاد",
    "quiet_raise": {
     "raised_on": "2026-11-08",
     "price_before": 1200.0,
@@ -45,187 +43,179 @@
     "raise_pct": 3282.5,
     "still_above_pre_raise_pct": 594.2
    },
-   "last_seen": "2026-12-26",
-   "captured_at": "2026-12-26T10:53:06+00:00",
+   "last_seen": "2026-12-27",
+   "captured_at": "2026-12-27T11:02:28+00:00",
    "history": [
     {
      "date": "2026-08-09",
      "price": 35799.0
     },
     {
-     "date": "2026-08-10",
+     "date": "2026-08-11",
      "price": 40265.7
     },
     {
-     "date": "2026-08-12",
-     "price": 39674.35
+     "date": "2026-08-13",
+     "price": 39022.4
     },
     {
-     "date": "2026-08-14",
-     "price": 40265.7
+     "date": "2026-08-15",
+     "price": 40235.45
     },
     {
-     "date": "2026-08-16",
-     "price": 39331.4
+     "date": "2026-09-12",
+     "price": 39783.0
     },
     {
-     "date": "2026-09-16",
-     "price": 39029.25
+     "date": "2026-09-18",
+     "price": 38902.9
     },
     {
-     "date": "2026-10-11",
-     "price": 40949.0
-    },
-    {
-     "date": "2026-10-14",
-     "price": 41084.8
+     "date": "2026-10-13",
+     "price": 41086.55
     },
     {
      "date": "2026-10-15",
      "price": 905.0
     },
     {
-     "date": "2026-10-16",
-     "price": 1888.0
+     "date": "2026-10-17",
+     "price": 2023.0
     },
     {
-     "date": "2026-10-18",
-     "price": 49000.0
+     "date": "2026-10-19",
+     "price": 41849.1
     },
     {
-     "date": "2026-10-20",
-     "price": 40949.0
+     "date": "2026-10-22",
+     "price": 3009.0
     },
     {
-     "date": "2026-10-23",
-     "price": 1199.0
+     "date": "2026-10-24",
+     "price": 2299.0
     },
     {
-     "date": "2026-10-25",
-     "price": 42319.05
-    },
-    {
-     "date": "2026-10-27",
+     "date": "2026-10-26",
      "price": 42707.0
     },
     {
-     "date": "2026-10-29",
-     "price": 3250.0
+     "date": "2026-10-28",
+     "price": 4699.0
     },
     {
-     "date": "2026-11-01",
-     "price": 43333.0
+     "date": "2026-10-30",
+     "price": 4142.0
     },
     {
-     "date": "2026-11-03",
+     "date": "2026-11-02",
+     "price": 43250.0
+    },
+    {
+     "date": "2026-11-04",
      "price": 43000.0
     },
     {
-     "date": "2026-11-05",
-     "price": 3076.0
+     "date": "2026-11-06",
+     "price": 42522.5
     },
     {
-     "date": "2026-11-07",
-     "price": 1200.0
+     "date": "2026-11-08",
+     "price": 40590.0
     },
     {
-     "date": "2026-11-09",
-     "price": 1450.0
+     "date": "2026-11-10",
+     "price": 1236.0
     },
     {
-     "date": "2026-11-11",
-     "price": 1450.0
+     "date": "2026-11-12",
+     "price": 1468.0
     },
     {
-     "date": "2026-11-13",
-     "price": 2650.0
+     "date": "2026-11-14",
+     "price": 45449.0
     },
     {
-     "date": "2026-11-15",
-     "price": 2650.0
+     "date": "2026-11-16",
+     "price": 45449.0
     },
     {
-     "date": "2026-11-17",
-     "price": 49000.0
+     "date": "2026-11-18",
+     "price": 1475.0
     },
     {
-     "date": "2026-11-19",
-     "price": 7833.33
+     "date": "2026-11-20",
+     "price": 46443.95
     },
     {
-     "date": "2026-11-21",
-     "price": 44500.0
+     "date": "2026-11-22",
+     "price": 44099.5
     },
     {
-     "date": "2026-11-23",
-     "price": 46800.0
+     "date": "2026-11-24",
+     "price": 2399.0
     },
     {
-     "date": "2026-11-25",
-     "price": 2205.0
+     "date": "2026-11-26",
+     "price": 8000.0
     },
     {
-     "date": "2026-11-27",
-     "price": 2025.0
+     "date": "2026-11-29",
+     "price": 8083.33
     },
     {
-     "date": "2026-11-30",
-     "price": 1799.0
+     "date": "2026-12-03",
+     "price": 3200.0
     },
     {
-     "date": "2026-12-04",
-     "price": 3400.0
+     "date": "2026-12-05",
+     "price": 17666.67
     },
     {
-     "date": "2026-12-06",
+     "date": "2026-12-07",
      "price": 53000.0
     },
     {
-     "date": "2026-12-08",
-     "price": 2199.0
+     "date": "2026-12-09",
+     "price": 52888.0
     },
     {
-     "date": "2026-12-10",
-     "price": 4656.0
+     "date": "2026-12-11",
+     "price": 54000.0
     },
     {
-     "date": "2026-12-12",
-     "price": 53678.0
-    },
-    {
-     "date": "2026-12-14",
+     "date": "2026-12-13",
      "price": 53638.95
     },
     {
-     "date": "2026-12-17",
+     "date": "2026-12-16",
      "price": 2500.0
     },
     {
-     "date": "2026-12-19",
+     "date": "2026-12-18",
+     "price": 56106.0
+    },
+    {
+     "date": "2026-12-20",
      "price": 3500.0
     },
     {
-     "date": "2026-12-21",
-     "price": 3199.0
-    },
-    {
-     "date": "2026-12-23",
-     "price": 57631.0
+     "date": "2026-12-22",
+     "price": 2023.0
     },
     {
      "date": "2026-12-24",
      "price": 57730.95
     },
     {
-     "date": "2026-12-25",
-     "price": 57730.95
+     "date": "2026-12-26",
+     "price": 8330.0
     },
     {
-     "date": "2026-12-26",
+     "date": "2026-12-27",
      "price": 8330.0
     }
    ],
-   "is_new": true
+   "is_new": false
   },
   {
    "sku_id": "hair-beader-2in1",
@@ -238,16 +228,16 @@
    "affiliate_url": "",
    "image": "https://f.nooncdn.com/p/pnsku/N16618713A/45/_/1764242083/24584243-a639-4030-94aa-e86ea7dab804.jpg?width=1200",
    "current_price": 269.0,
-   "baseline_price": 337.2,
+   "baseline_price": 336.35,
    "lowest_price": 68.0,
    "highest_price": 716.5,
-   "delta_pct": 20.2,
+   "delta_pct": 20.0,
    "observed_pct": 62.5,
-   "days_tracked": 80,
+   "days_tracked": 81,
    "verdict": "real",
    "tone": "jade",
-   "headline_en": "Real deal — 20.2% below its usual price",
-   "headline_ar": "خصم حقيقي — أقل بـ 20.2% من سعره المعتاد",
+   "headline_en": "Real deal — 20.0% below its usual price",
+   "headline_ar": "خصم حقيقي — أقل بـ 20.0% من سعره المعتاد",
    "quiet_raise": {
     "raised_on": "2026-11-06",
     "price_before": 68.0,
@@ -255,8 +245,8 @@
     "raise_pct": 525.0,
     "still_above_pre_raise_pct": 295.6
    },
-   "last_seen": "2026-12-26",
-   "captured_at": "2026-12-26T10:54:07+00:00",
+   "last_seen": "2026-12-27",
+   "captured_at": "2026-12-27T11:03:44+00:00",
    "history": [
     {
      "date": "2026-08-10",
@@ -343,15 +333,11 @@
      "price": 315.56
     },
     {
-     "date": "2026-11-14",
-     "price": 253.05
+     "date": "2026-11-15",
+     "price": 400.0
     },
     {
-     "date": "2026-11-16",
-     "price": 610.0
-    },
-    {
-     "date": "2026-11-18",
+     "date": "2026-11-17",
      "price": 636.0
     },
     {
@@ -359,75 +345,75 @@
      "price": 716.5
     },
     {
-     "date": "2026-11-20",
+     "date": "2026-11-21",
+     "price": 638.0
+    },
+    {
+     "date": "2026-11-23",
      "price": 269.0
     },
     {
-     "date": "2026-11-22",
+     "date": "2026-11-25",
+     "price": 313.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 274.0
+    },
+    {
+     "date": "2026-11-29",
      "price": 269.0
     },
     {
-     "date": "2026-11-24",
-     "price": 528.8
+     "date": "2026-12-03",
+     "price": 400.0
     },
     {
-     "date": "2026-11-26",
-     "price": 530.5
+     "date": "2026-12-05",
+     "price": 325.0
     },
     {
-     "date": "2026-11-28",
-     "price": 269.0
-    },
-    {
-     "date": "2026-11-30",
-     "price": 269.0
-    },
-    {
-     "date": "2026-12-04",
+     "date": "2026-12-07",
      "price": 89.67
     },
     {
-     "date": "2026-12-06",
-     "price": 87.0
-    },
-    {
-     "date": "2026-12-08",
-     "price": 89.67
-    },
-    {
-     "date": "2026-12-10",
-     "price": 89.67
-    },
-    {
-     "date": "2026-12-12",
+     "date": "2026-12-09",
      "price": 269.0
     },
     {
-     "date": "2026-12-14",
+     "date": "2026-12-11",
      "price": 88.0
     },
     {
-     "date": "2026-12-17",
-     "price": 390.0
-    },
-    {
-     "date": "2026-12-19",
+     "date": "2026-12-13",
      "price": 269.0
     },
     {
-     "date": "2026-12-21",
+     "date": "2026-12-16",
+     "price": 277.0
+    },
+    {
+     "date": "2026-12-18",
+     "price": 376.0
+    },
+    {
+     "date": "2026-12-20",
      "price": 269.0
     },
     {
-     "date": "2026-12-23",
+     "date": "2026-12-22",
      "price": 269.0
     },
     {
-     "date": "2026-12-25",
+     "date": "2026-12-24",
      "price": 269.0
     },
     {
      "date": "2026-12-26",
+     "price": 269.0
+    },
+    {
+     "date": "2026-12-27",
      "price": 269.0
     }
    ],
@@ -645,74 +631,6 @@
     {
      "date": "2026-08-16",
      "price": 70.05
-    }
-   ],
-   "is_new": false
-  },
-  {
-   "sku_id": "black-knitted-blouse",
-   "name_en": "Black Shirring Fitted Short Sleeve Blouse",
-   "name_ar": "بلوزة سوداء بياقة قائمة بأكمام قصيرة",
-   "category": "fashion",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/black-shirring-drape-detailed-fitted-fitted-short-sleeve-stand-collar-stretch-knitted-blouse/Z2755DAFE7A69C3E1F26AZ/p/",
-   "affiliate_url": "",
-   "image": "https://f.nooncdn.com/p/pzsku/Z2755DAFE7A69C3E1F26AZ/45/_/1780596328/73ade377-ee3e-4060-8c51-3a0d9b7fa169.jpg?width=1200",
-   "current_price": 359.0,
-   "baseline_price": 626.56,
-   "lowest_price": 359.0,
-   "highest_price": 660.0,
-   "delta_pct": 42.7,
-   "observed_pct": 45.6,
-   "days_tracked": 10,
-   "verdict": "dropped",
-   "tone": "jade",
-   "headline_en": "We watched it fall 45.6% in 10 days",
-   "headline_ar": "شفناه بينزل 45.6% في 10 يوم",
-   "quiet_raise": null,
-   "last_seen": "2026-12-26",
-   "captured_at": "2026-12-26T10:52:12+00:00",
-   "history": [
-    {
-     "date": "2026-08-09",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-10",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-11",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-12",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-13",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-14",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-15",
-     "price": 660.0
-    },
-    {
-     "date": "2026-08-16",
-     "price": 660.0
-    },
-    {
-     "date": "2026-12-25",
-     "price": 359.0
-    },
-    {
-     "date": "2026-12-26",
-     "price": 359.0
     }
    ],
    "is_new": false
@@ -1505,6 +1423,70 @@
     {
      "date": "2026-08-16",
      "price": 1428.0
+    }
+   ],
+   "is_new": false
+  },
+  {
+   "sku_id": "executive-leather-notebook",
+   "name_en": "Executive Leather Notebook",
+   "name_ar": "نوتبوك جلد تنفيذي",
+   "category": "stationery",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/executive-leather-notebook/Z08DCADD21C9D9FD8F9DFZ/p/",
+   "affiliate_url": "",
+   "image": "https://f.nooncdn.com/p/pzsku/Z08DCADD21C9D9FD8F9DFZ/45/_/1727266563/c82438cf-276d-4953-9d8a-c643187277a6.jpg?width=1200",
+   "current_price": 280.0,
+   "baseline_price": 375.75,
+   "lowest_price": 140.0,
+   "highest_price": 2026.0,
+   "delta_pct": 25.5,
+   "observed_pct": 86.2,
+   "days_tracked": 9,
+   "verdict": "learning",
+   "tone": "neutral",
+   "headline_en": "Watching this price — verdict in 5 days",
+   "headline_ar": "بنتابع السعر — الحكم خلال 5 يوم",
+   "quiet_raise": null,
+   "last_seen": "2026-12-27",
+   "captured_at": "2026-12-27T11:05:18+00:00",
+   "history": [
+    {
+     "date": "2026-08-10",
+     "price": 140.0
+    },
+    {
+     "date": "2026-08-11",
+     "price": 140.0
+    },
+    {
+     "date": "2026-08-12",
+     "price": 140.0
+    },
+    {
+     "date": "2026-08-13",
+     "price": 140.0
+    },
+    {
+     "date": "2026-08-14",
+     "price": 140.0
+    },
+    {
+     "date": "2026-08-15",
+     "price": 140.0
+    },
+    {
+     "date": "2026-08-16",
+     "price": 140.0
+    },
+    {
+     "date": "2026-11-28",
+     "price": 2026.0
+    },
+    {
+     "date": "2026-12-27",
+     "price": 280.0
     }
    ],
    "is_new": false
