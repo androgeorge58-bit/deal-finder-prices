@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:05:18+00:00",
+ "generated_at": "2026-12-28T12:56:51+00:00",
  "schema_version": 2,
  "thresholds": {
   "min_days": 14,
@@ -25,26 +25,26 @@
    "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/",
    "affiliate_url": "",
    "image": "https://f.nooncdn.com/p/pzsku/ZC16790565664993C16C6Z/45/_/1780467076/64f3c076-a87b-451e-8e59-6ac258f179cf.jpg?width=1200",
-   "current_price": 8330.0,
-   "baseline_price": 26232.02,
+   "current_price": 4706.95,
+   "baseline_price": 26013.7,
    "lowest_price": 905.0,
    "highest_price": 57730.95,
-   "delta_pct": 68.2,
-   "observed_pct": 85.6,
-   "days_tracked": 82,
+   "delta_pct": 81.9,
+   "observed_pct": 91.8,
+   "days_tracked": 83,
    "verdict": "real",
    "tone": "jade",
-   "headline_en": "Real deal — 68.2% below its usual price",
-   "headline_ar": "خصم حقيقي — أقل بـ 68.2% من سعره المعتاد",
+   "headline_en": "Real deal — 81.9% below its usual price",
+   "headline_ar": "خصم حقيقي — أقل بـ 81.9% من سعره المعتاد",
    "quiet_raise": {
     "raised_on": "2026-11-08",
     "price_before": 1200.0,
     "price_after": 40590.0,
     "raise_pct": 3282.5,
-    "still_above_pre_raise_pct": 594.2
+    "still_above_pre_raise_pct": 292.2
    },
-   "last_seen": "2026-12-27",
-   "captured_at": "2026-12-27T11:02:28+00:00",
+   "last_seen": "2026-12-28",
+   "captured_at": "2026-12-28T12:54:33+00:00",
    "history": [
     {
      "date": "2026-08-09",
@@ -211,8 +211,8 @@
      "price": 8330.0
     },
     {
-     "date": "2026-12-27",
-     "price": 8330.0
+     "date": "2026-12-28",
+     "price": 4706.95
     }
    ],
    "is_new": false
@@ -228,16 +228,16 @@
    "affiliate_url": "",
    "image": "https://f.nooncdn.com/p/pnsku/N16618713A/45/_/1764242083/24584243-a639-4030-94aa-e86ea7dab804.jpg?width=1200",
    "current_price": 269.0,
-   "baseline_price": 336.35,
+   "baseline_price": 335.52,
    "lowest_price": 68.0,
    "highest_price": 716.5,
-   "delta_pct": 20.0,
+   "delta_pct": 19.8,
    "observed_pct": 62.5,
-   "days_tracked": 81,
+   "days_tracked": 82,
    "verdict": "real",
    "tone": "jade",
-   "headline_en": "Real deal — 20.0% below its usual price",
-   "headline_ar": "خصم حقيقي — أقل بـ 20.0% من سعره المعتاد",
+   "headline_en": "Real deal — 19.8% below its usual price",
+   "headline_ar": "خصم حقيقي — أقل بـ 19.8% من سعره المعتاد",
    "quiet_raise": {
     "raised_on": "2026-11-06",
     "price_before": 68.0,
@@ -245,99 +245,103 @@
     "raise_pct": 525.0,
     "still_above_pre_raise_pct": 295.6
    },
-   "last_seen": "2026-12-27",
-   "captured_at": "2026-12-27T11:03:44+00:00",
+   "last_seen": "2026-12-28",
+   "captured_at": "2026-12-28T12:55:45+00:00",
    "history": [
     {
      "date": "2026-08-10",
      "price": 337.15
     },
     {
-     "date": "2026-08-11",
-     "price": 337.1
+     "date": "2026-08-12",
+     "price": 392.48
     },
     {
-     "date": "2026-08-13",
+     "date": "2026-08-14",
      "price": 359.95
     },
     {
-     "date": "2026-08-15",
+     "date": "2026-08-16",
      "price": 359.95
     },
     {
-     "date": "2026-09-16",
-     "price": 275.05
+     "date": "2026-09-19",
+     "price": 273.55
     },
     {
-     "date": "2026-10-11",
-     "price": 269.0
-    },
-    {
-     "date": "2026-10-14",
+     "date": "2026-10-13",
      "price": 360.0
     },
     {
-     "date": "2026-10-16",
-     "price": 368.0
-    },
-    {
-     "date": "2026-10-18",
-     "price": 359.95
-    },
-    {
-     "date": "2026-10-20",
+     "date": "2026-10-15",
      "price": 350.0
     },
     {
-     "date": "2026-10-23",
-     "price": 355.0
+     "date": "2026-10-17",
+     "price": 376.0
     },
     {
-     "date": "2026-10-25",
+     "date": "2026-10-19",
+     "price": 360.0
+    },
+    {
+     "date": "2026-10-22",
+     "price": 400.0
+    },
+    {
+     "date": "2026-10-24",
      "price": 323.96
     },
     {
-     "date": "2026-10-27",
+     "date": "2026-10-26",
+     "price": 355.0
+    },
+    {
+     "date": "2026-10-28",
      "price": 360.0
     },
     {
-     "date": "2026-10-29",
-     "price": 350.0
+     "date": "2026-10-30",
+     "price": 318.95
     },
     {
-     "date": "2026-11-01",
-     "price": 251.7
+     "date": "2026-11-02",
+     "price": 291.65
     },
     {
-     "date": "2026-11-03",
-     "price": 650.0
+     "date": "2026-11-04",
+     "price": 716.0
     },
     {
      "date": "2026-11-05",
      "price": 68.0
     },
     {
-     "date": "2026-11-07",
-     "price": 327.0
+     "date": "2026-11-06",
+     "price": 425.0
     },
     {
-     "date": "2026-11-09",
-     "price": 525.0
+     "date": "2026-11-08",
+     "price": 350.0
     },
     {
-     "date": "2026-11-11",
-     "price": 480.0
+     "date": "2026-11-10",
+     "price": 339.0
     },
     {
-     "date": "2026-11-13",
+     "date": "2026-11-12",
      "price": 315.56
     },
     {
-     "date": "2026-11-15",
-     "price": 400.0
+     "date": "2026-11-14",
+     "price": 253.05
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-16",
+     "price": 610.0
+    },
+    {
+     "date": "2026-11-18",
      "price": 636.0
     },
     {
@@ -345,75 +349,79 @@
      "price": 716.5
     },
     {
-     "date": "2026-11-21",
-     "price": 638.0
-    },
-    {
-     "date": "2026-11-23",
+     "date": "2026-11-20",
      "price": 269.0
     },
     {
-     "date": "2026-11-25",
-     "price": 313.0
-    },
-    {
-     "date": "2026-11-27",
-     "price": 274.0
-    },
-    {
-     "date": "2026-11-29",
+     "date": "2026-11-22",
      "price": 269.0
     },
     {
-     "date": "2026-12-03",
-     "price": 400.0
+     "date": "2026-11-24",
+     "price": 528.8
     },
     {
-     "date": "2026-12-05",
-     "price": 325.0
+     "date": "2026-11-26",
+     "price": 530.5
     },
     {
-     "date": "2026-12-07",
+     "date": "2026-11-28",
+     "price": 269.0
+    },
+    {
+     "date": "2026-11-30",
+     "price": 269.0
+    },
+    {
+     "date": "2026-12-04",
      "price": 89.67
     },
     {
-     "date": "2026-12-09",
+     "date": "2026-12-06",
+     "price": 87.0
+    },
+    {
+     "date": "2026-12-08",
+     "price": 89.67
+    },
+    {
+     "date": "2026-12-10",
+     "price": 89.67
+    },
+    {
+     "date": "2026-12-12",
      "price": 269.0
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-14",
      "price": 88.0
     },
     {
-     "date": "2026-12-13",
+     "date": "2026-12-17",
+     "price": 390.0
+    },
+    {
+     "date": "2026-12-19",
      "price": 269.0
     },
     {
-     "date": "2026-12-16",
-     "price": 277.0
-    },
-    {
-     "date": "2026-12-18",
-     "price": 376.0
-    },
-    {
-     "date": "2026-12-20",
+     "date": "2026-12-21",
      "price": 269.0
     },
     {
-     "date": "2026-12-22",
+     "date": "2026-12-23",
      "price": 269.0
     },
     {
-     "date": "2026-12-24",
-     "price": 269.0
-    },
-    {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
      "price": 269.0
     },
     {
      "date": "2026-12-27",
+     "price": 269.0
+    },
+    {
+     "date": "2026-12-28",
      "price": 269.0
     }
    ],
