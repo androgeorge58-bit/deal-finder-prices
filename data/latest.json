@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:56:51+00:00",
+ "generated_at": "2026-12-29T12:09:35+00:00",
  "schema_version": 2,
  "thresholds": {
   "min_days": 14,
@@ -8,12 +8,16 @@
  "total_tracked": 1879,
  "counts": {
   "lowest": 0,
-  "real": 2,
+  "real": 5,
   "dropped": 21,
-  "learning": 377,
+  "learning": 374,
   "fake": 0
  },
- "new_today": [],
+ "new_today": [
+  "detergent-oriental-9kg",
+  "accuchek-strips-50",
+  "mens-deo-dark-wood-50ml"
+ ],
  "deals": [
   {
    "sku_id": "ps5-slim-disc",
@@ -25,26 +29,26 @@
    "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/",
    "affiliate_url": "",
    "image": "https://f.nooncdn.com/p/pzsku/ZC16790565664993C16C6Z/45/_/1780467076/64f3c076-a87b-451e-8e59-6ac258f179cf.jpg?width=1200",
-   "current_price": 4706.95,
-   "baseline_price": 26013.7,
+   "current_price": 8330.0,
+   "baseline_price": 25756.99,
    "lowest_price": 905.0,
    "highest_price": 57730.95,
-   "delta_pct": 81.9,
-   "observed_pct": 91.8,
-   "days_tracked": 83,
+   "delta_pct": 67.7,
+   "observed_pct": 85.6,
+   "days_tracked": 84,
    "verdict": "real",
    "tone": "jade",
-   "headline_en": "Real deal — 81.9% below its usual price",
-   "headline_ar": "خصم حقيقي — أقل بـ 81.9% من سعره المعتاد",
+   "headline_en": "Real deal — 67.7% below its usual price",
+   "headline_ar": "خصم حقيقي — أقل بـ 67.7% من سعره المعتاد",
    "quiet_raise": {
     "raised_on": "2026-11-08",
     "price_before": 1200.0,
     "price_after": 40590.0,
     "raise_pct": 3282.5,
-    "still_above_pre_raise_pct": 292.2
+    "still_above_pre_raise_pct": 594.2
    },
-   "last_seen": "2026-12-28",
-   "captured_at": "2026-12-28T12:54:33+00:00",
+   "last_seen": "2026-12-29",
+   "captured_at": "2026-12-29T12:07:00+00:00",
    "history": [
     {
      "date": "2026-08-09",
@@ -131,91 +135,717 @@
      "price": 1468.0
     },
     {
-     "date": "2026-11-14",
-     "price": 45449.0
+     "date": "2026-11-15",
+     "price": 2650.0
     },
     {
-     "date": "2026-11-16",
-     "price": 45449.0
+     "date": "2026-11-17",
+     "price": 49000.0
     },
     {
-     "date": "2026-11-18",
-     "price": 1475.0
+     "date": "2026-11-19",
+     "price": 7833.33
     },
     {
-     "date": "2026-11-20",
-     "price": 46443.95
+     "date": "2026-11-21",
+     "price": 44500.0
     },
     {
-     "date": "2026-11-22",
-     "price": 44099.5
+     "date": "2026-11-23",
+     "price": 46800.0
     },
     {
-     "date": "2026-11-24",
-     "price": 2399.0
+     "date": "2026-11-25",
+     "price": 2205.0
     },
     {
-     "date": "2026-11-26",
-     "price": 8000.0
+     "date": "2026-11-27",
+     "price": 2025.0
     },
     {
-     "date": "2026-11-29",
-     "price": 8083.33
+     "date": "2026-11-30",
+     "price": 1799.0
     },
     {
-     "date": "2026-12-03",
-     "price": 3200.0
+     "date": "2026-12-04",
+     "price": 3400.0
     },
     {
-     "date": "2026-12-05",
-     "price": 17666.67
-    },
-    {
-     "date": "2026-12-07",
+     "date": "2026-12-06",
      "price": 53000.0
     },
     {
-     "date": "2026-12-09",
-     "price": 52888.0
+     "date": "2026-12-08",
+     "price": 2199.0
     },
     {
-     "date": "2026-12-11",
-     "price": 54000.0
+     "date": "2026-12-10",
+     "price": 4656.0
     },
     {
-     "date": "2026-12-13",
+     "date": "2026-12-12",
+     "price": 53678.0
+    },
+    {
+     "date": "2026-12-14",
      "price": 53638.95
     },
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "price": 2500.0
     },
     {
-     "date": "2026-12-18",
-     "price": 56106.0
-    },
-    {
-     "date": "2026-12-20",
+     "date": "2026-12-19",
      "price": 3500.0
     },
     {
-     "date": "2026-12-22",
-     "price": 2023.0
+     "date": "2026-12-21",
+     "price": 3199.0
+    },
+    {
+     "date": "2026-12-23",
+     "price": 57631.0
     },
     {
      "date": "2026-12-24",
      "price": 57730.95
     },
     {
-     "date": "2026-12-26",
+     "date": "2026-12-25",
+     "price": 57730.95
+    },
+    {
+     "date": "2026-12-27",
      "price": 8330.0
     },
     {
-     "date": "2026-12-28",
-     "price": 4706.95
+     "date": "2026-12-29",
+     "price": 8330.0
     }
    ],
    "is_new": false
+  },
+  {
+   "sku_id": "detergent-oriental-9kg",
+   "name_en": "Automatic Powder Detergent Oriental 9kg",
+   "name_ar": "مسحوق غسيل أوتوماتيك أورينتال ٩ كجم",
+   "category": "supermarket",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/automatic-powder-detergent-oriental-8-1kg-9kg/N52141751A/p/",
+   "affiliate_url": "",
+   "image": "https://f.nooncdn.com/p/pnsku/N52141751A/45/_/1698145201/d946f074-c1c6-447c-94c5-d7503d943ada.jpg?width=1200",
+   "current_price": 187.99,
+   "baseline_price": 351.38,
+   "lowest_price": 86.67,
+   "highest_price": 1080.8,
+   "delta_pct": 46.5,
+   "observed_pct": 82.6,
+   "days_tracked": 84,
+   "verdict": "real",
+   "tone": "jade",
+   "headline_en": "Real deal — 46.5% below its usual price",
+   "headline_ar": "خصم حقيقي — أقل بـ 46.5% من سعره المعتاد",
+   "quiet_raise": {
+    "raised_on": "2026-11-30",
+    "price_before": 91.67,
+    "price_after": 550.0,
+    "raise_pct": 500.0,
+    "still_above_pre_raise_pct": 105.1
+   },
+   "last_seen": "2026-12-29",
+   "captured_at": "2026-12-29T12:04:13+00:00",
+   "history": [
+    {
+     "date": "2026-08-09",
+     "price": 550.0
+    },
+    {
+     "date": "2026-08-11",
+     "price": 529.95
+    },
+    {
+     "date": "2026-08-13",
+     "price": 515.0
+    },
+    {
+     "date": "2026-08-15",
+     "price": 515.0
+    },
+    {
+     "date": "2026-09-16",
+     "price": 519.95
+    },
+    {
+     "date": "2026-09-19",
+     "price": 519.95
+    },
+    {
+     "date": "2026-10-11",
+     "price": 519.0
+    },
+    {
+     "date": "2026-10-14",
+     "price": 519.0
+    },
+    {
+     "date": "2026-10-16",
+     "price": 186.0
+    },
+    {
+     "date": "2026-10-20",
+     "price": 199.0
+    },
+    {
+     "date": "2026-10-23",
+     "price": 186.0
+    },
+    {
+     "date": "2026-10-25",
+     "price": 519.0
+    },
+    {
+     "date": "2026-10-27",
+     "price": 1080.8
+    },
+    {
+     "date": "2026-10-29",
+     "price": 207.0
+    },
+    {
+     "date": "2026-11-01",
+     "price": 224.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 171.98
+    },
+    {
+     "date": "2026-11-05",
+     "price": 207.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 189.0
+    },
+    {
+     "date": "2026-11-09",
+     "price": 155.0
+    },
+    {
+     "date": "2026-11-11",
+     "price": 233.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 183.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 210.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 220.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 542.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 191.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 499.0
+    },
+    {
+     "date": "2026-11-25",
+     "price": 86.67
+    },
+    {
+     "date": "2026-11-26",
+     "price": 183.0
+    },
+    {
+     "date": "2026-11-28",
+     "price": 520.0
+    },
+    {
+     "date": "2026-11-30",
+     "price": 550.0
+    },
+    {
+     "date": "2026-12-04",
+     "price": 500.0
+    },
+    {
+     "date": "2026-12-06",
+     "price": 199.0
+    },
+    {
+     "date": "2026-12-08",
+     "price": 170.0
+    },
+    {
+     "date": "2026-12-10",
+     "price": 254.0
+    },
+    {
+     "date": "2026-12-12",
+     "price": 294.0
+    },
+    {
+     "date": "2026-12-14",
+     "price": 530.0
+    },
+    {
+     "date": "2026-12-17",
+     "price": 499.95
+    },
+    {
+     "date": "2026-12-19",
+     "price": 499.95
+    },
+    {
+     "date": "2026-12-21",
+     "price": 530.0
+    },
+    {
+     "date": "2026-12-23",
+     "price": 524.0
+    },
+    {
+     "date": "2026-12-25",
+     "price": 319.22
+    },
+    {
+     "date": "2026-12-27",
+     "price": 464.0
+    },
+    {
+     "date": "2026-12-29",
+     "price": 187.99
+    }
+   ],
+   "is_new": true
+  },
+  {
+   "sku_id": "accuchek-strips-50",
+   "name_en": "Accu-Chek Instant Blood Glucose 50 Test Strips",
+   "name_ar": "شرائط قياس السكر أكيوتشيك إنستانت ٥٠ شريط",
+   "category": "health",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/accu-chek-instant-blood-glucose-50-test-strips/N20894246A/p/",
+   "affiliate_url": "",
+   "image": "https://f.nooncdn.com/p/pzsku/Z93D44108322CA21BFFCDZ/45/_/1777375916/f3633faa-9638-4c80-b339-f60a1d96315a.jpg?width=1200",
+   "current_price": 450.0,
+   "baseline_price": 705.57,
+   "lowest_price": 114.0,
+   "highest_price": 1791.5,
+   "delta_pct": 36.2,
+   "observed_pct": 74.9,
+   "days_tracked": 83,
+   "verdict": "real",
+   "tone": "jade",
+   "headline_en": "Real deal — 36.2% below its usual price",
+   "headline_ar": "خصم حقيقي — أقل بـ 36.2% من سعره المعتاد",
+   "quiet_raise": {
+    "raised_on": "2026-12-16",
+    "price_before": 114.0,
+    "price_after": 699.0,
+    "raise_pct": 513.2,
+    "still_above_pre_raise_pct": 294.7
+   },
+   "last_seen": "2026-12-29",
+   "captured_at": "2026-12-29T12:09:18+00:00",
+   "history": [
+    {
+     "date": "2026-08-10",
+     "price": 640.0
+    },
+    {
+     "date": "2026-08-12",
+     "price": 640.0
+    },
+    {
+     "date": "2026-08-14",
+     "price": 640.0
+    },
+    {
+     "date": "2026-08-16",
+     "price": 640.0
+    },
+    {
+     "date": "2026-09-18",
+     "price": 640.0
+    },
+    {
+     "date": "2026-10-11",
+     "price": 640.0
+    },
+    {
+     "date": "2026-10-14",
+     "price": 599.0
+    },
+    {
+     "date": "2026-10-16",
+     "price": 640.0
+    },
+    {
+     "date": "2026-10-18",
+     "price": 640.0
+    },
+    {
+     "date": "2026-10-20",
+     "price": 640.0
+    },
+    {
+     "date": "2026-10-23",
+     "price": 699.0
+    },
+    {
+     "date": "2026-10-25",
+     "price": 720.0
+    },
+    {
+     "date": "2026-10-27",
+     "price": 660.0
+    },
+    {
+     "date": "2026-10-29",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-01",
+     "price": 750.0
+    },
+    {
+     "date": "2026-11-03",
+     "price": 389.0
+    },
+    {
+     "date": "2026-11-05",
+     "price": 660.0
+    },
+    {
+     "date": "2026-11-07",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 1791.5
+    },
+    {
+     "date": "2026-11-09",
+     "price": 1791.5
+    },
+    {
+     "date": "2026-11-11",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-13",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-15",
+     "price": 680.0
+    },
+    {
+     "date": "2026-11-17",
+     "price": 1000.0
+    },
+    {
+     "date": "2026-11-19",
+     "price": 630.0
+    },
+    {
+     "date": "2026-11-21",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-23",
+     "price": 680.0
+    },
+    {
+     "date": "2026-11-25",
+     "price": 660.0
+    },
+    {
+     "date": "2026-11-27",
+     "price": 699.0
+    },
+    {
+     "date": "2026-11-29",
+     "price": 699.0
+    },
+    {
+     "date": "2026-12-03",
+     "price": 699.0
+    },
+    {
+     "date": "2026-12-05",
+     "price": 699.0
+    },
+    {
+     "date": "2026-12-07",
+     "price": 850.0
+    },
+    {
+     "date": "2026-12-10",
+     "price": 749.0
+    },
+    {
+     "date": "2026-12-12",
+     "price": 623.0
+    },
+    {
+     "date": "2026-12-14",
+     "price": 114.0
+    },
+    {
+     "date": "2026-12-17",
+     "price": 670.0
+    },
+    {
+     "date": "2026-12-19",
+     "price": 670.0
+    },
+    {
+     "date": "2026-12-21",
+     "price": 670.0
+    },
+    {
+     "date": "2026-12-23",
+     "price": 699.0
+    },
+    {
+     "date": "2026-12-25",
+     "price": 699.0
+    },
+    {
+     "date": "2026-12-27",
+     "price": 699.0
+    },
+    {
+     "date": "2026-12-29",
+     "price": 450.0
+    }
+   ],
+   "is_new": true
+  },
+  {
+   "sku_id": "mens-deo-dark-wood-50ml",
+   "name_en": "Men Deep Black Carbon Antiperspirant Roll-On 50ml",
+   "name_ar": "مزيل عرق رجالي ديب بلاك كاربون ٥٠ مل",
+   "category": "supermarket",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/men-deep-black-carbon-dark-wood-antiperspirant-antibacterial-roll-on-dark-wood-50ml/N15767861A/p/",
+   "affiliate_url": "",
+   "image": "https://f.nooncdn.com/p/pnsku/N15767861A/45/_/1767607876/0eb84ad8-32b1-4d4f-877d-f223c3371966.jpg?width=1200",
+   "current_price": 100.7,
+   "baseline_price": 135.02,
+   "lowest_price": 72.68,
+   "highest_price": 237.0,
+   "delta_pct": 25.4,
+   "observed_pct": 57.5,
+   "days_tracked": 84,
+   "verdict": "real",
+   "tone": "jade",
+   "headline_en": "Real deal — 25.4% below its usual price",
+   "headline_ar": "خصم حقيقي — أقل بـ 25.4% من سعره المعتاد",
+   "quiet_raise": {
+    "raised_on": "2026-11-09",
+    "price_before": 73.0,
+    "price_after": 174.0,
+    "raise_pct": 138.4,
+    "still_above_pre_raise_pct": 37.9
+   },
+   "last_seen": "2026-12-29",
+   "captured_at": "2026-12-29T12:07:13+00:00",
+   "history": [
+    {
+     "date": "2026-08-10",
+     "price": 72.68
+    },
+    {
+     "date": "2026-08-12",
+     "price": 72.68
+    },
+    {
+     "date": "2026-08-14",
+     "price": 72.68
+    },
+    {
+     "date": "2026-08-16",
+     "price": 72.68
+    },
+    {
+     "date": "2026-09-16",
+     "price": 83.0
+    },
+    {
+     "date": "2026-09-19",
+     "price": 75.0
+    },
+    {
+     "date": "2026-10-13",
+     "price": 123.0
+    },
+    {
+     "date": "2026-10-15",
+     "price": 221.0
+    },
+    {
+     "date": "2026-10-17",
+     "price": 123.0
+    },
+    {
+     "date": "2026-10-18",
+     "price": 237.0
+    },
+    {
+     "date": "2026-10-19",
+     "price": 207.0
+    },
+    {
+     "date": "2026-10-22",
+     "price": 170.0
+    },
+    {
+     "date": "2026-10-24",
+     "price": 187.0
+    },
+    {
+     "date": "2026-10-26",
+     "price": 189.0
+    },
+    {
+     "date": "2026-10-28",
+     "price": 195.0
+    },
+    {
+     "date": "2026-10-30",
+     "price": 180.0
+    },
+    {
+     "date": "2026-11-02",
+     "price": 165.0
+    },
+    {
+     "date": "2026-11-04",
+     "price": 135.0
+    },
+    {
+     "date": "2026-11-06",
+     "price": 170.0
+    },
+    {
+     "date": "2026-11-08",
+     "price": 73.0
+    },
+    {
+     "date": "2026-11-10",
+     "price": 123.0
+    },
+    {
+     "date": "2026-11-12",
+     "price": 73.0
+    },
+    {
+     "date": "2026-11-14",
+     "price": 91.0
+    },
+    {
+     "date": "2026-11-16",
+     "price": 91.0
+    },
+    {
+     "date": "2026-11-18",
+     "price": 164.0
+    },
+    {
+     "date": "2026-11-20",
+     "price": 139.0
+    },
+    {
+     "date": "2026-11-22",
+     "price": 141.0
+    },
+    {
+     "date": "2026-11-24",
+     "price": 139.0
+    },
+    {
+     "date": "2026-11-26",
+     "price": 76.0
+    },
+    {
+     "date": "2026-11-28",
+     "price": 78.0
+    },
+    {
+     "date": "2026-11-30",
+     "price": 150.0
+    },
+    {
+     "date": "2026-12-04",
+     "price": 97.45
+    },
+    {
+     "date": "2026-12-06",
+     "price": 97.45
+    },
+    {
+     "date": "2026-12-08",
+     "price": 97.45
+    },
+    {
+     "date": "2026-12-11",
+     "price": 123.0
+    },
+    {
+     "date": "2026-12-13",
+     "price": 188.0
+    },
+    {
+     "date": "2026-12-16",
+     "price": 184.88
+    },
+    {
+     "date": "2026-12-18",
+     "price": 170.0
+    },
+    {
+     "date": "2026-12-20",
+     "price": 123.0
+    },
+    {
+     "date": "2026-12-22",
+     "price": 123.0
+    },
+    {
+     "date": "2026-12-24",
+     "price": 97.45
+    },
+    {
+     "date": "2026-12-26",
+     "price": 123.0
+    },
+    {
+     "date": "2026-12-28",
+     "price": 123.0
+    },
+    {
+     "date": "2026-12-29",
+     "price": 100.7
+    }
+   ],
+   "is_new": true
   },
   {
    "sku_id": "hair-beader-2in1",
@@ -228,16 +858,16 @@
    "affiliate_url": "",
    "image": "https://f.nooncdn.com/p/pnsku/N16618713A/45/_/1764242083/24584243-a639-4030-94aa-e86ea7dab804.jpg?width=1200",
    "current_price": 269.0,
-   "baseline_price": 335.52,
+   "baseline_price": 334.71,
    "lowest_price": 68.0,
    "highest_price": 716.5,
-   "delta_pct": 19.8,
+   "delta_pct": 19.6,
    "observed_pct": 62.5,
-   "days_tracked": 82,
+   "days_tracked": 83,
    "verdict": "real",
    "tone": "jade",
-   "headline_en": "Real deal — 19.8% below its usual price",
-   "headline_ar": "خصم حقيقي — أقل بـ 19.8% من سعره المعتاد",
+   "headline_en": "Real deal — 19.6% below its usual price",
+   "headline_ar": "خصم حقيقي — أقل بـ 19.6% من سعره المعتاد",
    "quiet_raise": {
     "raised_on": "2026-11-06",
     "price_before": 68.0,
@@ -245,8 +875,8 @@
     "raise_pct": 525.0,
     "still_above_pre_raise_pct": 295.6
    },
-   "last_seen": "2026-12-28",
-   "captured_at": "2026-12-28T12:55:45+00:00",
+   "last_seen": "2026-12-29",
+   "captured_at": "2026-12-29T12:08:08+00:00",
    "history": [
     {
      "date": "2026-08-10",
@@ -421,7 +1051,7 @@
      "price": 269.0
     },
     {
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "price": 269.0
     }
    ],
@@ -1436,6 +2066,82 @@
    "is_new": false
   },
   {
+   "sku_id": "black-knitted-blouse",
+   "name_en": "Black Shirring Fitted Short Sleeve Blouse",
+   "name_ar": "بلوزة سوداء بياقة قائمة بأكمام قصيرة",
+   "category": "fashion",
+   "retailer": "noon",
+   "claimed_was": null,
+   "url": "https://www.noon.com/egypt-en/black-shirring-drape-detailed-fitted-fitted-short-sleeve-stand-collar-stretch-knitted-blouse/Z2755DAFE7A69C3E1F26AZ/p/",
+   "affiliate_url": "",
+   "image": "https://f.nooncdn.com/p/pzsku/Z2755DAFE7A69C3E1F26AZ/45/_/1780596328/73ade377-ee3e-4060-8c51-3a0d9b7fa169.jpg?width=1200",
+   "current_price": 449.0,
+   "baseline_price": 616.45,
+   "lowest_price": 359.0,
+   "highest_price": 783.0,
+   "delta_pct": 27.2,
+   "observed_pct": 42.7,
+   "days_tracked": 12,
+   "verdict": "learning",
+   "tone": "neutral",
+   "headline_en": "Watching this price — verdict in 2 days",
+   "headline_ar": "بنتابع السعر — الحكم خلال 2 يوم",
+   "quiet_raise": null,
+   "last_seen": "2026-12-29",
+   "captured_at": "2026-12-29T12:05:41+00:00",
+   "history": [
+    {
+     "date": "2026-08-09",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-10",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-11",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-12",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-13",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-14",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-15",
+     "price": 660.0
+    },
+    {
+     "date": "2026-08-16",
+     "price": 660.0
+    },
+    {
+     "date": "2026-12-25",
+     "price": 359.0
+    },
+    {
+     "date": "2026-12-26",
+     "price": 359.0
+    },
+    {
+     "date": "2026-12-27",
+     "price": 783.0
+    },
+    {
+     "date": "2026-12-29",
+     "price": 449.0
+    }
+   ],
+   "is_new": false
+  },
+  {
    "sku_id": "executive-leather-notebook",
    "name_en": "Executive Leather Notebook",
    "name_ar": "نوتبوك جلد تنفيذي",
@@ -2095,50 +2801,6 @@
     {
      "date": "2026-08-16",
      "price": 18490.0
-    }
-   ],
-   "is_new": false
-  },
-  {
-   "sku_id": "khaki-linen-shirt",
-   "name_en": "Khaki Sleeveless Linen Look Shirt",
-   "name_ar": "قميص كتاني بيج بدون أكمام",
-   "category": "fashion",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/khaki-zero-sleeve-linen-look-regular-regular-pattern-woven-shirt/ZE474B7548537F4466EE8Z/p/",
-   "affiliate_url": "",
-   "image": "",
-   "current_price": 359.0,
-   "baseline_price": 380.33,
-   "lowest_price": 359.0,
-   "highest_price": 391.0,
-   "delta_pct": 5.6,
-   "observed_pct": 8.2,
-   "days_tracked": 4,
-   "verdict": "learning",
-   "tone": "neutral",
-   "headline_en": "Watching this price — verdict in 10 days",
-   "headline_ar": "بنتابع السعر — الحكم خلال 10 يوم",
-   "quiet_raise": null,
-   "last_seen": "2026-12-26",
-   "captured_at": "2026-12-26T10:51:59+00:00",
-   "history": [
-    {
-     "date": "2026-08-09",
-     "price": 391.0
-    },
-    {
-     "date": "2026-08-10",
-     "price": 391.0
-    },
-    {
-     "date": "2026-12-25",
-     "price": 359.0
-    },
-    {
-     "date": "2026-12-26",
-     "price": 359.0
     }
    ],
    "is_new": false
@@ -17167,142 +17829,6 @@
     {
      "date": "2026-08-12",
      "price": 113.95
-    }
-   ],
-   "is_new": false
-  },
-  {
-   "sku_id": "noon-n29007965a",
-   "name_en": "Persil Automatic Gel Detergent Mainstream ( 26 Washloads ) - Blue 2.6kg",
-   "name_ar": "Persil Automatic Gel Detergent Mainstream ( 26 Washloads ) - Blue 2.6kg",
-   "category": "supermarket",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/automatic-gel-detergent-mainstream-26-washloads-blue-2-6kg/N29007965A/p/?o=beab8b20b7b10ebb",
-   "affiliate_url": "",
-   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
-   "current_price": 234.95,
-   "baseline_price": 234.95,
-   "lowest_price": 234.95,
-   "highest_price": 234.95,
-   "delta_pct": 0.0,
-   "observed_pct": 0.0,
-   "days_tracked": 5,
-   "verdict": "learning",
-   "tone": "neutral",
-   "headline_en": "Watching this price — verdict in 9 days",
-   "headline_ar": "بنتابع السعر — الحكم خلال 9 يوم",
-   "quiet_raise": null,
-   "last_seen": "2026-08-16",
-   "captured_at": "2026-08-16T05:06:18+00:00",
-   "history": [
-    {
-     "date": "2026-08-12",
-     "price": 234.95
-    },
-    {
-     "date": "2026-08-13",
-     "price": 234.95
-    },
-    {
-     "date": "2026-08-14",
-     "price": 234.95
-    },
-    {
-     "date": "2026-08-15",
-     "price": 234.95
-    },
-    {
-     "date": "2026-08-16",
-     "price": 234.95
-    }
-   ],
-   "is_new": false
-  },
-  {
-   "sku_id": "noon-n29007967a",
-   "name_en": "Persil Automatic Gel Detergent Lavender ( 26 Washloads ) 2.6kg",
-   "name_ar": "Persil Automatic Gel Detergent Lavender ( 26 Washloads ) 2.6kg",
-   "category": "supermarket",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/automatic-gel-detergent-lavender-26-washloads-2-6kg/N29007967A/p/?o=bcc32b54f85d635f",
-   "affiliate_url": "",
-   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
-   "current_price": 234.95,
-   "baseline_price": 234.95,
-   "lowest_price": 234.95,
-   "highest_price": 234.95,
-   "delta_pct": 0.0,
-   "observed_pct": 0.0,
-   "days_tracked": 5,
-   "verdict": "learning",
-   "tone": "neutral",
-   "headline_en": "Watching this price — verdict in 9 days",
-   "headline_ar": "بنتابع السعر — الحكم خلال 9 يوم",
-   "quiet_raise": null,
-   "last_seen": "2026-08-16",
-   "captured_at": "2026-08-16T05:06:18+00:00",
-   "history": [
-    {
-     "date": "2026-08-12",
-     "price": 234.95
-    },
-    {
-     "date": "2026-08-13",
-     "price": 234.95
-    },
-    {
-     "date": "2026-08-14",
-     "price": 234.95
-    },
-    {
-     "date": "2026-08-15",
-     "price": 234.95
-    },
-    {
-     "date": "2026-08-16",
-     "price": 234.95
-    }
-   ],
-   "is_new": false
-  },
-  {
-   "sku_id": "noon-n29165537a",
-   "name_en": "Vanish Liquid Stain Remover -  Coloured & White Clothes | 450ml",
-   "name_ar": "Vanish Liquid Stain Remover -  Coloured & White Clothes | 450ml",
-   "category": "supermarket",
-   "retailer": "noon",
-   "claimed_was": null,
-   "url": "https://www.noon.com/egypt-en/vanish-liquid-stain-remover-coloured-white-clothes-450ml/N29165537A/p/?o=cfad32738500797d",
-   "affiliate_url": "",
-   "image": "https://f.nooncdn.com/s/app/com/noon/images/media-placeholder.svg",
-   "current_price": 52.89,
-   "baseline_price": 52.89,
-   "lowest_price": 52.89,
-   "highest_price": 52.89,
-   "delta_pct": 0.0,
-   "observed_pct": 0.0,
-   "days_tracked": 3,
-   "verdict": "learning",
-   "tone": "neutral",
-   "headline_en": "Watching this price — verdict in 11 days",
-   "headline_ar": "بنتابع السعر — الحكم خلال 11 يوم",
-   "quiet_raise": null,
-   "last_seen": "2026-08-16",
-   "captured_at": "2026-08-16T05:06:18+00:00",
-   "history": [
-    {
-     "date": "2026-08-14",
-     "price": 52.89
-    },
-    {
-     "date": "2026-08-15",
-     "price": 52.89
-    },
-    {
-     "date": "2026-08-16",
-     "price": 52.89
     }
    ],
    "is_new": false
